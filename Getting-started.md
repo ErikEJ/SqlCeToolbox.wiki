@@ -19,9 +19,11 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 
 [Known Issues]
 
-![Demo video on Channel 9 (version 4.0)](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSToolbox2_1.png)
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSToolbox2_1.png)
+[Demo video on Channel 9 (version 4.0)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/SQL-Server-Compact-and-SQLite-Toolbox)
 
-[image:Demo video on Channel 9 (version 2.6)|vstoolboxvidsmall.png|http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-Toolbox-SQL-Server-Compact-Toolbox]
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/vstoolboxvidsmall.png)
+[Demo video on Channel 9 (version 2.6)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-Toolbox-SQL-Server-Compact-Toolbox)
 
 !! How do I contribute
 
