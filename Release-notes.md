@@ -4,12 +4,13 @@
 
 * Now with Graphical Query Plan directly in the product, no longer need to launch SSMS or similar. (Using: https://github.com/Giorgi/LINQPad.QueryPlanVisualizer )
 
-**Fixes**
+**Fixes and improvements**
 
 * Only show SQLite data types in Table Builder
-* Enable support for Dev15
+* Enable support for Dev15 (next version of Visual Studio)
 * Improved About dialog with 150% font size
-* Improved VS version check
+* Improved Visual Studio version check
+* Clarify that the DDEX providers do not support the Data Source Configuration Wizard
 
 **Bug fixes**
 
