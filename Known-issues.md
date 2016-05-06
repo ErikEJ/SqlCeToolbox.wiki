@@ -31,7 +31,7 @@ You cannot add a 4.0 connection:
 
 **Solution**
 
-Check your About screen (Question mark icon) - the SQL Server Compact 4.0 runtime MSI must be installed.
+Check your About screen (Question mark icon) - the SQL Server Compact 4.0 runtime MSI must be installed. Download link above.
 
 **Issue**
 
