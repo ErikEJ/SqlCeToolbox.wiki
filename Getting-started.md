@@ -25,7 +25,7 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/vstoolboxvidsmall.png)
 [Demo video on Channel 9 (version 2.6)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-Toolbox-SQL-Server-Compact-Toolbox)
 
-!! How do I contribute
+# How do I contribute
 
 If you encounter a bug or have a feature request, please use the [Issue Tracker]|https://github.com/ErikEJ/SqlCeToolbox/issues/new] 
 
