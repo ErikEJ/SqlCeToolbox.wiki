@@ -15,7 +15,7 @@ The Toolbox requires one of these SQL Server Compact runtime MSIs to be installe
 
 You get this error message:
 
-(https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolboxerror.png)
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolboxerror.png)
 
 (The Toolbox depends on this)
 
@@ -27,7 +27,7 @@ Reinstall/Repair your SQL Server Compact 3.5 SP2 installation. Download link abo
 
 You cannot add a 4.0 connection:
 
-(https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VS10_SQLCE_toolbx.jpg)
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VS10_SQLCE_toolbx.jpg)
 
 **Solution**
 
