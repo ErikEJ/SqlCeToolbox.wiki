@@ -8,8 +8,10 @@ If you like this free tool, I would be very grateful for a [review](https://visu
 
 You can always get in touch with me on [Twitter - @ErikEJ](http://twitter.com/ErikEJ)
 
-The Toolbox requires one of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file;
+The Toolbox requires one of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file:
+
 [Download 3.5 SP2](http://www.microsoft.com/en-us/download/details.aspx?id=5783) - installed with VS 2010
+
 [Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709) - installed with VS 2012
 (No runtimes are installed with VS 2013 and VS 2015)
 
@@ -30,4 +32,3 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 If you encounter a bug or have a feature request, please use the [Issue Tracker]|https://github.com/ErikEJ/SqlCeToolbox/issues/new] 
 
 The Toolbox is open source and welcomes any contribution. 
-
