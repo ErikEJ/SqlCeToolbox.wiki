@@ -2,7 +2,7 @@
 Congratulations, you have now installed the add-in. 
 To start using it in Visual Studio, launch the Toolbox from the button in Server Explorer, or from the Tools menu:
 
-[image:toolbox4.png]
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolbox4.png)
 
 If you like this free tool, I would be very grateful for a [review](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1/view/Reviews)
 
