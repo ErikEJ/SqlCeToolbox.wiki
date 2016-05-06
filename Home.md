@@ -1,4 +1,4 @@
-# How do I get started?
+# How do I get started using the Toolbox?
 Congratulations, you have now installed the add-in. 
 To start using it in Visual Studio, launch the Toolbox from the button in Server Explorer, or from the Tools menu:
 
@@ -25,7 +25,7 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 
 !! How do I contribute
 
-If you encounter a bug or have a feature request, please use the [url:Issue Tracker|https://github.com/ErikEJ/SqlCeToolbox/issues/new] 
+If you encounter a bug or have a feature request, please use the [Issue Tracker]|https://github.com/ErikEJ/SqlCeToolbox/issues/new] 
+
 The Toolbox is open source and welcomes any contribution. 
 
-[How to Guides]
