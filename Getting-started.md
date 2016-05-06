@@ -29,6 +29,6 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 
 # How do I contribute
 
-If you encounter a bug or have a feature request, please use the [Issue Tracker]|https://github.com/ErikEJ/SqlCeToolbox/issues/new] 
+If you encounter a bug or have a feature request, please use the [Issue Tracker](https://github.com/ErikEJ/SqlCeToolbox/issues/new)
 
 The Toolbox is open source and welcomes any contribution. 
