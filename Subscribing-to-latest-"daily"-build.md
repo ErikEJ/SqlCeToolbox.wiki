@@ -25,3 +25,4 @@ That's it. You've now added the nightly feed to Visual Studio and updates will s
 ## Extensions and Updates
 
 You can now see the updates coming in to the Tools -> Extensions and Updates dialog.
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSIX2.png)
