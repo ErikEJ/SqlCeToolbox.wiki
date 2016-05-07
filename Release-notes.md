@@ -6,6 +6,7 @@
 
 **Fixes and improvements**
 
+
 * Minimized VS UI blocking on launch, by getting the list of databases in the background
 * Only show SQLite data types in Table Builder
 * Enable support for Dev15 (next version of Visual Studio)
@@ -18,4 +19,4 @@
 * Connection dialog should not close on error when clicking OK
 * Enable SQLite datetime editing in "Edit Table Data" to be optional
 * Forcing DDEX registration for the SQLCE 3.5 provider did not work
-* Scroll bars was always visible in Query editor
+* Scroll bars were always visible in Query editor
