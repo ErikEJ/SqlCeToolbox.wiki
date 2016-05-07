@@ -17,5 +17,5 @@
 
 * Connection dialog should not close on error when clicking OK
 * Enable SQLite datetime editing in "Edit Table Data" to be optional
-* Forcing DDEX registration for the SQLCE 3.5 provider did not Work
-
+* Forcing DDEX registration for the SQLCE 3.5 provider did not work
+* Scroll bars was always visible in Query editor
