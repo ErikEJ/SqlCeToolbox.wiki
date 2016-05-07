@@ -1,7 +1,7 @@
 Visual Studio is capable of subscribing to extension feeds, so you will be notified of any updates, and Visual Studio 
 2015 can automatically update your extensions.
 
-The daily build is available on [Open VSIX gallery](http://VSXIgallery.com)
+The daily build is available on [Open VSIX gallery](http://VSIXgallery.com)
 
 ## Feed URL
 
