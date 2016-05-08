@@ -6,7 +6,7 @@
 * Enable support for Dev15 (next version of Visual Studio)
 * Minimized VS UI blocking on launch, by getting the list of databases in the background
 
-**Fixes and improvements**
+**Improvements**
 
 * Only show SQLite data types in Table Builder
 * Improved About dialog with 150% font size
