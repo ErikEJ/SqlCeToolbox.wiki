@@ -22,6 +22,6 @@
 * Enable SQLite datetime editing in "Edit Table Data" to be optional
 * Forcing DDEX registration for the SQLCE 3.5 provider did not work
 * Scroll bars were always visible in Query editor
-* Crash caused by broken SQL Compact 3.5 SP1 installation prevented by always forcing 3.5 SP2 for SQL Compact 3.5 support to be available
+* Crash caused by broken SQL Compact 3.5 SP1 installation prevented by requiring version 3.5 SP2 in order for SQL Compact 3.5 support to be available
 * Fix for OOM exception with large files in SQL Editor (thanks https://github.com/AlexL70 )
 
