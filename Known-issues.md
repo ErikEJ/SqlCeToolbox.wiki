@@ -53,6 +53,6 @@ Make sure the .csv file is saved in UTF-8 format
 
 SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project 
 
-**Solution*
+**Solution**
 
 https://documentation.red-gate.com/display/SS1/Unsaved+documents+cannot+be+cut+or+copied+to+the+clipboard+from+the+Miscellaneous+Files+project 
