@@ -1,8 +1,8 @@
 # Release 4.6 (planned)
 
 **New features**
-
-* Now with Graphical Query Plan directly in the product, no longer need to launch SSMS or similar. (Using: https://github.com/Giorgi/LINQPad.QueryPlanVisualizer )
+* Entity Framework Code First from DacPac (ie SQL Server Data Tool Database Project) 
+* Graphical Query Plan directly in the product, no longer need to launch SSMS or similar. (Using: https://github.com/Giorgi/LINQPad.QueryPlanVisualizer )
 * New code generation option for SQL Server Compact: Entity Framework Code First from Database (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
 * Enable support for Dev 15 (next version of Visual Studio)
 * Minimized VS UI blocking on launch, by getting the list of databases in the background
@@ -24,4 +24,4 @@
 * Scroll bars were always visible in Query editor
 * Crash caused by broken SQL Compact 3.5 SP1 installation prevented by requiring version 3.5 SP2 in order for SQL Compact 3.5 support to be available
 * Fix for OOM exception with large files in SQL Editor (thanks https://github.com/AlexL70 )
-
+* Fix SQLite date default (was missing a space after "current_timestamp" )
