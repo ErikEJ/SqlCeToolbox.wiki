@@ -13,7 +13,8 @@
 * Improved About dialog with 150% font size
 * Improved Visual Studio version check
 * Clarify that the DDEX providers do not support the Data Source Configuration Wizard
-* Made simple result grid the default, and made result font slightly smaller
+* Made simple result grid the default
+* Query editor and text result pane now use the default Text Editor font size and font family
 * Improved visibility of Column Search dialog in Edit grid
 
 **Bug fixes**
