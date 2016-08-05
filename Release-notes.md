@@ -25,6 +25,7 @@
 * Fix for OOM exception with large files in SQL Editor (thanks https://github.com/AlexL70 )
 * Crash caused by broken SQL Compact 3.5 SP1 installation prevented by requiring version 3.5 SP2 in order for SQL Compact 3.5 support to be available
 * Enable SQLite datetime editing in "Edit Table Data" to be optional
-* Fix SQLite date default (was missing a space after "current_timestamp" )
+* Fix SQLite date default (was missing a space after "current_timestamp")
 * Enable SQLite DataAccess.cs code gen with .NET Core projects
+* SQLite foreign keys with multiple columns were not scripted correctly
 
