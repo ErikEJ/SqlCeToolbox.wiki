@@ -2,7 +2,7 @@
 
 **New features**
 * New code generation option for SQL Server Compact: Entity Framework Code First from Database (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
-* Entity Framework Code First from DacPac, the output from a SQL Server Data Tool Database Project. Only for SQL Server
+* Entity Framework Code First from DacPac  - the output from a SQL Server Data Tools Database Project. Only for SQL Server (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
 * Graphical Query Plan directly in the product, no longer need to launch SSMS or similar. (Using: https://github.com/Giorgi/LINQPad.QueryPlanVisualizer )
 * Enable support for Dev 15 (next version of Visual Studio)
 
