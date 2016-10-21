@@ -4,7 +4,7 @@
 * New code generation option for SQL Server Compact: Entity Framework Code First from Database (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
 * Entity Framework Code First from DacPac  - the output from a SQL Server Data Tools Database Project. Only for SQL Server (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
 * Graphical Query Plan directly in the product, no longer need to launch SSMS or similar. (Using: https://github.com/Giorgi/LINQPad.QueryPlanVisualizer )
-* Enable support for Dev 15 (next version of Visual Studio)
+* Enable support for Dev 15 Preview (next version of Visual Studio)
 
 **Improvements**
 
@@ -18,14 +18,19 @@
 * Improved visibility of Column Search dialog in Edit grid
 
 **Bug fixes**
-
+UI
 * Connection dialog should not close on error when clicking OK
-* Forcing DDEX registration for the SQLCE 3.5 provider did not work
 * Scroll bars were always visible in Query editor
 * Fix for OOM exception with large files in SQL Editor (thanks https://github.com/AlexL70 )
+
+SQL Server Compact
+* Forcing DDEX registration for the SQLCE 3.5 provider did not work (from the About dialog)
 * Crash caused by broken SQL Compact 3.5 SP1 installation prevented by requiring version 3.5 SP2 in order for SQL Compact 3.5 support to be available
+
+SQLite
 * Enable SQLite datetime editing in "Edit Table Data" to be optional
 * Fix SQLite date default (was missing a space after "current_timestamp")
 * Enable SQLite DataAccess.cs code gen with .NET Core projects
 * SQLite foreign keys with multiple columns were not scripted correctly
+* SQLite rowid primary keys were sometimes scripted incorrectly
 
