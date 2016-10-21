@@ -18,16 +18,20 @@
 * Improved visibility of Column Search dialog in Edit grid
 
 **Bug fixes**
+
 UI
+
 * Connection dialog should not close on error when clicking OK
 * Scroll bars were always visible in Query editor
 * Fix for OOM exception with large files in SQL Editor (thanks https://github.com/AlexL70 )
 
 SQL Server Compact
+
 * Forcing DDEX registration for the SQLCE 3.5 provider did not work (from the About dialog)
 * Crash caused by broken SQL Compact 3.5 SP1 installation prevented by requiring version 3.5 SP2 in order for SQL Compact 3.5 support to be available
 
 SQLite
+
 * Enable SQLite datetime editing in "Edit Table Data" to be optional
 * Fix SQLite date default (was missing a space after "current_timestamp")
 * Enable SQLite DataAccess.cs code gen with .NET Core projects
