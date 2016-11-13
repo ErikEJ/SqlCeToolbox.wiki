@@ -45,14 +45,18 @@ Generate a diff script
 More examples here:
 
 Script a database to SQLite 
+
 http://erikej.blogspot.dk/2013/03/sql-server-compact-code-snippet-of-week.html
 
 Migrate a SQL Compact database to SQL Server 
+
 http://erikej.blogspot.dk/2013/03/sql-server-compact-code-snippet-of-week_8.html
 
 Generate a CREATE TABLE script 
+
 http://erikej.blogspot.dk/2013/03/sql-server-compact-code-snippet-of-week_12.html
 
 Script all data in a table
+
 http://erikej.blogspot.dk/2013/05/sql-server-compact-code-snippet-of-week_9.html
 
