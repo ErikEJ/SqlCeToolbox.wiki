@@ -39,5 +39,6 @@ Generate a diff script
         {
             SqlCeDiff.CreateDiffScript(sourceRepository, targetRepository, generator);
            //textBox.Text = generator.GeneratedScript;
-    }
-}
+        }
+   }
+
