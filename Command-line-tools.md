@@ -22,6 +22,7 @@ To create a schema diff script
       ExportSQLCE.exe diff "Data Source=D:\Northwind.sdf;" "Data Source=.\SQLEXPRESS,Inital Catalog=Northwind" NorthwindDiff.sql
 
 To create a database graph
+
       ExportSQLCE.exe dgml [SQL Compact or SQL Server Connection String (source)] [output file location]
 
       ExportSQLCE.exe dgml "Data Source=D:\Northwind.sdf;" C:\temp\northwind.dgml
