@@ -51,8 +51,6 @@ ExportSQLCE.exe [SQL CE Connection String] [output file location] [sqlite]
      Export2SQLCE.exe "Data Source=(local);Initial Catalog=Northwind;Integrated Security=True" Northwind.sql exclude:dbo.Shippers,dbo.Suppliers
      Export2SQLCE.exe "Data Source=(local);Initial Catalog=Northwind;Integrated Security=True" Northwind.sql sqlite
 
-Notice that the SQL Server Export currently does not support identically named tables in different schemas.
-
 ## Command line utilities optional parameters
 
 **exclude**
