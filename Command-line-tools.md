@@ -1,7 +1,7 @@
 This project contains 4 command line applications:
 
 - ExportSqlCE - for scripting an entire SQL Server Compact 3.5 database
-- ExportSqlCE40 - for scripting an entire SQL Server Compact 3.1 database
+- ExportSqlCE40 - for scripting an entire SQL Server Compact 4.0 database
 - ExportSqlCE31 - for scripting an entire SQL Server Compact 3.1 database
 and
 - Export2SqlCE - for scripting an entire SQL Server 2005/2008 database providing SQL Compact compatible T-SQL statements.
@@ -43,7 +43,7 @@ ExportSQLCE.exe [SQL CE Connection String] [output file location] [sqlite]
 
 ## Command line for Export2SqlCE
 
- Export2SQLCE.exe [SQL Server Connection String] [output file location] [[exclude]] [[schemaonly]] [[sqlite]] [[saveimages]] [[preservedateanddatetime2]] [[keepschema]]
+ Export2SQLCE.exe "SQL Server Connection String" "output file location" [exclude] [schemaonly] [sqlite] [saveimages] [preservedateanddatetime2] [keepschema]
  (exclude, schemaonly, saveimages, keepschema and preservedateanddatetime2 are optional parameters)
  
      Export2SQLCE.exe "Data Source=(local);Initial Catalog=Northwind;Integrated Security=True" Northwind.sql
@@ -53,7 +53,7 @@ ExportSQLCE.exe [SQL CE Connection String] [output file location] [sqlite]
 
 Notice that the SQL Server Export currently does not support identically named tables in different schemas.
 
-### Command line utilities optional parameters
+## Command line utilities optional parameters
 
 **exclude**
 - list of tables to be excluded from scripting, separated by commas - sample: exclude:dbo.Shippers,dbo.Products
