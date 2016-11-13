@@ -6,6 +6,8 @@ This project contains 4 command line applications:
 and
 - Export2SqlCE - for scripting an entire SQL Server 2005/2008 database providing SQL Compact compatible T-SQL statements.
 
+The latest version of the command lien tools are available here: https://github.com/ErikEJ/SqlCeToolbox/releases 
+
 Command line samples for ExportSqlCE, ExportSqlCE40 and ExportSqlCE31:
 
 **To generate a SQL script from the database file**
