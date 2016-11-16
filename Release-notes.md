@@ -1,4 +1,4 @@
-# Release 4.6 (planned for November 2016)
+# Release 4.6 (November 16, 2016)
 
 **New features**
 * New code generation option for SQL Server Compact: Entity Framework Code First from Database (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
