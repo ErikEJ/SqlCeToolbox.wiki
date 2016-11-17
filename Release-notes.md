@@ -41,7 +41,7 @@ SQLite
 # Release 4.x (post 4.6)
 
 **New features**
-* New code generation option for SQL Server Compact: Entity Framework Code First from Database (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
+* New code generation option for SQL Server: Entity Framework Code First from DACPAC! (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
 
 **Improvements**
 
