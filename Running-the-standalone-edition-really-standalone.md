@@ -8,7 +8,7 @@ In some situations, it could be nice to be able to run the standalone edition on
 
 2. Place the downloaded .exe in it's own folder.
 
-3. Add an app.config file named SqlCe40Toolbox.exe.config
+3. Add an app.config file named SqlCe40Toolbox.exe.config, with the following contents:
 
 ```
       <configuration>
@@ -30,4 +30,12 @@ In some situations, it could be nice to be able to run the standalone edition on
      </configuration>
 ```
 
+4: Copy System.Data.SqlServerCe.dll and the x86 folder from 
+```
+C:\Program Files (x86)\Microsoft SQL Server Compact Edition\v4.0\Private
+```
+
+Zip up all these files, and share the zip file!
+
+A sample .zip file is [available here](https://github.com/ErikEJ/SqlCeToolbox/files/595369/PrivateTest.zip)
 
