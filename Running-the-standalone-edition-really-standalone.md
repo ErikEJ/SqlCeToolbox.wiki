@@ -10,7 +10,7 @@ In some situations, it could be nice to be able to run the standalone edition on
 
 3. Add an app.config file named SqlCe40Toolbox.exe.config
 
-
+```
       <configuration>
       <runtime>
          <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
@@ -28,5 +28,6 @@ In some situations, it could be nice to be able to run the standalone edition on
         </DbProviderFactories>
        </system.data>
      </configuration>
+```
 
 
