@@ -1,3 +1,22 @@
+# Release 4.x (post 4.6)
+
+**New features**
+* New code generation option for SQL Server: Entity Framework Code First from DACPAC! (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator ) (planned)
+
+**Improvements**
+
+**Bug fixes**
+
+UI
+
+* Font size was too small compared to editor font (needed to multiply by 1.33333!)
+
+SQL Server Compact
+
+
+SQLite
+
+
 # Release 4.6 (November 16, 2016)
 
 **New features**
@@ -37,22 +56,3 @@ SQLite
 * SQLite foreign keys with multiple columns were not scripted correctly
 * SQLite rowid primary keys were sometimes scripted incorrectly
 * SQL Server and SQL Compact => SQLite scripts now include rowversion column 
-
-# Release 4.x (post 4.6)
-
-**New features**
-* New code generation option for SQL Server: Entity Framework Code First from DACPAC! (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
-
-**Improvements**
-
-**Bug fixes**
-
-UI
-
-
-SQL Server Compact
-
-
-SQLite
-
-
