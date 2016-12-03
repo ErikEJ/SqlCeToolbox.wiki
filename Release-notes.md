@@ -9,15 +9,19 @@
 
 UI
 
-* Font size was too small compared to editor font (needed to multiply by 1.33333!)
-
 SQL Server Compact
-
 
 SQLite
 
+# Release 4.6.11 (daily build)
 
-# Release 4.6 (November 16, 2016)
+**Bug fixes**
+
+UI
+
+* Font size was too small compared to editor font (needed to multiply by 1.33333!)
+
+# Release 4.6.0 (November 16, 2016)
 
 **New features**
 * New code generation option for SQL Server Compact: Entity Framework Code First from Database (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator )
