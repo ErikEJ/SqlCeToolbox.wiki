@@ -13,7 +13,7 @@ SQL Server Compact
 
 SQLite
 
-# Release 4.6.11 (daily build)
+# Release 4.6.11 (December 3, 2016)
 
 **Bug fixes**
 
