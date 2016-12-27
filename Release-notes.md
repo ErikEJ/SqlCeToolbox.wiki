@@ -3,15 +3,23 @@
 **New features**
 * New code generation option for SQL Server: Entity Framework Code First from DACPAC! (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator ) (planned)
 
+* Script SQLite database now includes views and triggers
+
 **Improvements**
+
+* SSMS extension now lists connected databases from Object Explorer (on-demand)
 
 **Bug fixes**
 
 UI
 
+* Individual SQL editor windows options did not stick 
+
 SQL Server Compact
 
 SQLite
+
+
 
 # Release 4.6.11 (December 3, 2016)
 
