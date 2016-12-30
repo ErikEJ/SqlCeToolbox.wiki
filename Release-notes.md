@@ -8,6 +8,7 @@
 **Improvements**
 
 * SSMS extension now lists connected databases from Object Explorer (on-demand)
+* SQLite views now have "View Data as Report" option
 
 **Bug fixes**
 
@@ -19,6 +20,7 @@ SQL Server Compact
 
 SQLite
 
+* SQLite triggers moved under related table in Explorer tree
 
 
 # Release 4.6.11 (December 3, 2016)
