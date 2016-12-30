@@ -9,6 +9,7 @@
 
 * SSMS extension now lists connected databases from Object Explorer (on-demand)
 * SQLite views now have "View Data as Report" option
+* EDMX generation no longer available (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 
 **Bug fixes**
 
