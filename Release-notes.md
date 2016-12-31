@@ -5,10 +5,12 @@
 * Script SQLite database now includes views and triggers
 * SQLite views now have "View Data as Report" option
 * Added Connect and New Query buttons to Explorer Toolbar
-* EDMX generation no longer available (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 * SSMS extension now lists connected databases from Object Explorer (on-demand)
 
 **Improvements**
+
+* EDMX generation no longer available (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
+* SQLite triggers moved under related table in Explorer tree
 
 **Bug fixes**
 
@@ -19,9 +21,6 @@ UI
 SQL Server Compact
 
 SQLite
-
-* SQLite triggers moved under related table in Explorer tree
-
 
 # Release 4.6.11 (December 3, 2016)
 
