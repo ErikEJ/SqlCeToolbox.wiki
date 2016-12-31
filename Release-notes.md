@@ -2,14 +2,13 @@
 
 **New features**
 * New code generation option for SQL Server: Entity Framework Code First from DACPAC! (using https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator ) (planned)
-
 * Script SQLite database now includes views and triggers
+* SQLite views now have "View Data as Report" option
+* Added Connect and New Query buttons to Explorer Toolbar
+* EDMX generation no longer available (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
+* SSMS extension now lists connected databases from Object Explorer (on-demand)
 
 **Improvements**
-
-* SSMS extension now lists connected databases from Object Explorer (on-demand)
-* SQLite views now have "View Data as Report" option
-* EDMX generation no longer available (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 
 **Bug fixes**
 
