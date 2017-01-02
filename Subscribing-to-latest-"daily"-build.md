@@ -1,11 +1,13 @@
 Visual Studio is capable of subscribing to extension feeds, so you will be notified of any updates, and Visual Studio 
-2015 can automatically update your extensions.
+2015and later can automatically update your extensions.
 
 The daily build is available on [Open VSIX gallery](http://VSIXgallery.com)
 
 ## Feed URL
 
-The feed URL for the Toolbox is: http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
+The feed URL for the Visual Stuido Toolbox is: http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
+
+The feed URL for the SSMS Toolbox is: http://vsixgallery.com/feed/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760
 
 ## Setup
 
@@ -17,6 +19,10 @@ Click the **Add** button and fill in the name and URL fields.
 **Name:** Give it a name you like
 
 **URL:** http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
+
+or 
+
+**URL:**http://vsixgallery.com/feed/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760
 
 And finally click the **Apply** button.
 
