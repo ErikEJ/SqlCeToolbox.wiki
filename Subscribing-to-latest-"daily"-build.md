@@ -5,7 +5,7 @@ The daily build is available on [Open VSIX gallery](http://VSIXgallery.com)
 
 ## Feed URL
 
-The feed URL for the Visual Studio Toolbox is: http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
+The URL for the Visual Studio Toolbox feed is: http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
 
 ## Setup
 
