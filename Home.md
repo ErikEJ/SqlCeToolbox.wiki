@@ -29,4 +29,10 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 
 If you encounter a bug or have a feature request, please use the [Issue Tracker](https://github.com/ErikEJ/SqlCeToolbox/issues/new)
 
-The Toolbox is open source and welcomes any contribution. 
+The Toolbox is open source and welcomes any contribution.
+
+# Building and debugging
+
+In order to build the source code, use Visual Studio 2015. You will also need the SQL Server Compact 3.5 SP2 and 4.0 runtimes installed. To debug, make VsToolbox the startup project, and ensure your build configuration is Debug, x86 (not AnyCPU)
+
+
