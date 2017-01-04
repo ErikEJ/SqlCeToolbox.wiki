@@ -4,7 +4,7 @@ In some situations, it could be nice to be able to run the standalone edition on
 
 # How
 
-1. Download the latest daily standalone build (see xxx)
+1. Download the latest daily standalone build (see https://github.com/ErikEJ/SqlCeToolbox/releases)
 
 2. Place the downloaded .exe in it's own folder.
 
