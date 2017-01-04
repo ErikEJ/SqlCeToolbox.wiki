@@ -6,10 +6,8 @@ Menu options are grayed out (unavailable)
 
 The Toolbox requires one of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file:
 
-[Download 3.5 SP2](http://www.microsoft.com/en-us/download/details.aspx?id=5783) - installed with VS 2010
-
-[Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709) - installed with VS 2012
-(No runtimes are installed with VS 2013 and later)
+[Download 3.5 SP2](http://www.microsoft.com/en-us/download/details.aspx?id=5783) 
+[Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
 **Issue**
 
