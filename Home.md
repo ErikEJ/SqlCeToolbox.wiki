@@ -1,6 +1,6 @@
 # How do I get started using the Toolbox?
 Congratulations, you have now installed the add-in. 
-To start using it in Visual Studio, launch the Toolbox from the button in Server Explorer, or from the Tools menu:
+To start using it in Visual Studio, launch the Toolbox from the button in Server Explorer, or from the Tools menu (View menu in SSMS):
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolbox4.png)
 
@@ -8,12 +8,13 @@ If you like this free tool, I would be very grateful for a [review](https://visu
 
 You can always get in touch with me on [Twitter - @ErikEJ](http://twitter.com/ErikEJ)
 
-The Toolbox requires one of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file:
+[Get an overview of my tools and utilities for embedded database development](http://erikej.github.io/SqlCeToolbox/)
 
-[Download 3.5 SP2](http://www.microsoft.com/en-us/download/details.aspx?id=5783) - installed with VS 2010
+The Toolbox requires one (or both) of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file:
 
-[Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709) - installed with VS 2012
-(No runtimes are installed with VS 2013 and VS 2015)
+[Download 3.5 SP2](http://www.microsoft.com/en-us/download/details.aspx?id=5783)
+
+[Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
 # How do I use the SQL Server Compact & SQLite Toolbox
 
