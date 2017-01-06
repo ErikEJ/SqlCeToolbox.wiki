@@ -6,10 +6,11 @@
 * SQLite views now have "View Data as Report" option
 * Added Connect and New Query buttons to Explorer Toolbar
 * SSMS extension now lists connected databases from Object Explorer (on-demand)
+* Made VS 2010 edition available (on demand only)
 
 **Improvements**
 
-* EDMX generation no longer available (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
+* EDMX generation no longer available/supported (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 * SQLite triggers moved under related table in Explorer tree
 
 **Bug fixes**
