@@ -15,6 +15,8 @@
 
 **Bug fixes**
 
+* Unable to script SQL Server computed, persisted columns
+
 UI
 
 * Individual SQL editor windows options did not stick 
