@@ -2,10 +2,11 @@
 
 **New features**
 * New code generation option for SQL Server: Entity Framework Code First from DACPAC using [EF Reverse POCO Template]( https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator)
+* [SSMS] Toolbox lists connected databases from Object Explorer (on-demand)
+* [SSMS] Get data directly from a SQL Server Compact table in a SQL Server database via OLEDB and SQLCLR
 * Script SQLite database now includes views and triggers
 * SQLite views now have "View Data as Report" option
 * Added Connect and New Query buttons to Explorer Toolbar
-* SSMS extension now lists connected databases from Object Explorer (on-demand)
 * Made VS 2010 edition available (on demand only)
 
 **Improvements**
