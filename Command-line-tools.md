@@ -4,9 +4,9 @@ This project contains 4 command line applications:
 - ExportSqlCE40 - for scripting an entire SQL Server Compact 4.0 database
 - ExportSqlCE31 - for scripting an entire SQL Server Compact 3.1 database
 and
-- Export2SqlCE - for scripting an entire SQL Server 2005/2008 database providing SQL Compact compatible T-SQL statements.
+- Export2SqlCE - for scripting an entire SQL Server 2008 and later database providing SQL Compact/SQLite compatible T-SQL statements.
 
-The latest version of the command lien tools are available here: https://github.com/ErikEJ/SqlCeToolbox/releases 
+The latest version of the command line tools are available here: https://github.com/ErikEJ/SqlCeToolbox/releases 
 
 ## Command line samples for ExportSqlCE, ExportSqlCE40 and ExportSqlCE31
 
@@ -43,7 +43,7 @@ ExportSQLCE.exe [SQL CE Connection String] [output file location] [sqlite]
 
 ## Command line for Export2SqlCE
 
- Export2SQLCE.exe "SQL Server Connection String" "output file location" [exclude] [schemaonly] [sqlite] [saveimages] [preservedateanddatetime2] [keepschema]
+ Export2SQLCE.exe "SQL Server Connection String" "output file location" [exclude] [schemaonly] [sqlite] [saveimages] [preservedateanddatetime2] [keepschema] 
  (exclude, schemaonly, saveimages, keepschema and preservedateanddatetime2 are optional parameters)
  
      Export2SQLCE.exe "Data Source=(local);Initial Catalog=Northwind;Integrated Security=True" Northwind.sql
