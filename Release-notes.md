@@ -14,6 +14,7 @@
 * EDMX generation no longer available/supported (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 * SQLite triggers moved under related table in Explorer tree
 * SQL panel in Edit Data grid now works much better with keyboard controls
+* [SSMS] Initial support for SSMS 17.x
 
 **Bug fixes**
 
