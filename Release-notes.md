@@ -19,6 +19,7 @@
 **Bug fixes**
 
 * Unable to script SQL Server computed, persisted columns
+* FixConnections could throw due to not catching SqlCeInvalidDatabaseFormatException
 
 UI
 
