@@ -1,4 +1,4 @@
-# Release 4.6.x (daily build)
+# Release 4.7.x (daily build, RC end of Feb 2017)
 
 **New features**
 * New code generation option for SQL Server: Entity Framework Code/Database First from DACPAC using [EF Reverse POCO Template]( https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator)
