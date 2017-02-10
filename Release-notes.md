@@ -1,7 +1,7 @@
 # Release 4.6.x (daily build)
 
 **New features**
-* New code generation option for SQL Server: Entity Framework Code First from DACPAC using [EF Reverse POCO Template]( https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator)
+* New code generation option for SQL Server: Entity Framework Code/Database First from DACPAC using [EF Reverse POCO Template]( https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator)
 * [SSMS] Toolbox lists connected databases from Object Explorer (on-demand)
 * [SSMS] Get data directly from a SQL Server Compact table in a SQL Server database via OLEDB and SQLCLR
 * Script SQLite database now includes views and triggers
