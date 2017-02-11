@@ -9,6 +9,7 @@
 * SQLite database: added Maintenance menu with Vacuum and Re-index
 * Added Connect and New Query buttons to Explorer Toolbar
 * Made VS 2010 edition available (on demand only)
+* Support for VS 2017 RTW
 
 **Improvements**
 
