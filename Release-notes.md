@@ -5,7 +5,8 @@
 * [SSMS] Toolbox lists connected databases from Object Explorer (on-demand)
 * [SSMS] Get data directly from a SQL Server Compact table in a SQL Server database via OLEDB and SQLCLR
 * Script SQLite database now includes views and triggers
-* SQLite views now have "View Data as Report" option
+* SQLite views: added "View Data as Report" option
+* SQLite database: added Maintenance menu with Vacuum and Re-index
 * Added Connect and New Query buttons to Explorer Toolbar
 * Made VS 2010 edition available (on demand only)
 
@@ -20,14 +21,7 @@
 
 * Unable to script SQL Server computed, persisted columns
 * FixConnections could throw due to not catching SqlCeInvalidDatabaseFormatException
-
-UI
-
-* Individual SQL editor windows options did not stick 
-
-SQL Server Compact
-
-SQLite
+* Individual SQL query editor windows options did not stick 
 
 # Release 4.6.11 (December 3, 2016)
 
