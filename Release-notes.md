@@ -10,6 +10,7 @@ Daily build - [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-48
 * SQLite views: added "View Data as Report" option
 * SQLite database: added Maintenance menu with Vacuum and Re-index
 * Added Connect and New Query buttons to Explorer Toolbar
+* SQL editor queries now run in background, preventing app from "freezing"
 * Made VS 2010 edition available (on demand only)
 * Support for VS 2017 RTW
 
