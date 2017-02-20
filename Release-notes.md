@@ -6,11 +6,9 @@ Daily build - [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-48
 
 * New code generation option for SQL Server, SQLite and SQL Compact: Entity Framework Core Model
 * New code generation option for SQL Server: Entity Framework Code/Database First from DACPAC using [EF Reverse POCO Template]( https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator)
-
 * SQLite database script now includes views and triggers
 * SQLite views: added "View Data as Report" option
 * SQLite database: added Maintenance menu with Vacuum and Re-index
-
 * Support for VS 2017 RTW
 * [SSMS] Toolbox lists connected databases from Object Explorer (on-demand)
 * [SSMS] Get data directly from a SQL Server Compact table in a SQL Server database via OLEDB and SQLCLR
