@@ -25,7 +25,8 @@ Daily build - [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-48
 
 * Unable to script SQL Server computed, persisted columns
 * FixConnections could throw due to not catching SqlCeInvalidDatabaseFormatException
-* Individual SQL query editor windows options did not stick 
+* Individual SQL query editor windows options did not stick
+* SQLite CSV import used invalid datetime format in generated INSERTs
 
 # Release 4.6.11 (December 3, 2016)
 
