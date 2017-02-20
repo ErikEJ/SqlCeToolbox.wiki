@@ -3,23 +3,27 @@
 Daily build - [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix) - [SQL Server Management Studio](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
 **New features**
+
+* New code generation option for SQL Server, SQLite and SQL Compact: Entity Framework Core Model
 * New code generation option for SQL Server: Entity Framework Code/Database First from DACPAC using [EF Reverse POCO Template]( https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator)
-* [SSMS] Toolbox lists connected databases from Object Explorer (on-demand)
-* [SSMS] Get data directly from a SQL Server Compact table in a SQL Server database via OLEDB and SQLCLR
-* Script SQLite database now includes views and triggers
+
+* SQLite database script now includes views and triggers
 * SQLite views: added "View Data as Report" option
 * SQLite database: added Maintenance menu with Vacuum and Re-index
-* Added Connect and New Query buttons to Explorer Toolbar
-* SQL editor queries now run in background, preventing app from "freezing"
-* Made VS 2010 edition available (on demand only)
+
 * Support for VS 2017 RTW
+* [SSMS] Toolbox lists connected databases from Object Explorer (on-demand)
+* [SSMS] Get data directly from a SQL Server Compact table in a SQL Server database via OLEDB and SQLCLR
+* [SSMS] Initial support for SSMS 17.x
 
 **Improvements**
 
-* EDMX generation no longer available/supported (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 * SQLite triggers moved under related table in Explorer tree
 * SQL panel in Edit Data grid now works much better with keyboard controls
-* [SSMS] Initial support for SSMS 17.x
+* Added Connect and New Query buttons to Explorer Toolbar
+* SQL editor queries now run in background, preventing app from "freezing"
+* Made VS 2010 edition available (on demand only)
+* EDMX generation no longer available/supported (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
 
 **Bug fixes**
 
