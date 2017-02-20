@@ -1,4 +1,4 @@
-# Release 4.7.x (daily build, Release end of Feb 2017)
+# Release 4.7.x (Release end of Feb 2017)
 
 Daily build - [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix) - [SQL Server Management Studio](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
