@@ -12,7 +12,3 @@ Conditions:
 - You must have posted a review of the Toolbox on VS MarketPlace
 
 Contact me directly to engage in this offer: ejlskov@hotmail.com
-
-(This page will be linked to during the VS 2017 launch campaign)
-
-Thanks to the following users for finding bugs in 4.7 RC: @rowanmiller, @ErikEJ
