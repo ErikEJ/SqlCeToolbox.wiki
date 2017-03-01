@@ -2,7 +2,7 @@
 
 Daily build: [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix) - [SQL Server Management Studio](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
-# Release 4.7.53 (February 27, 2017)
+# Release 4.7.61 (March 1, 2017)
 
 **New features**
 
@@ -25,6 +25,7 @@ Daily build: [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-480
 * SQL editor queries now run in background, preventing app from "freezing"
 * Made VS 2010 edition available (on demand only)
 * EDMX generation no longer available/supported (use EF Tools + Toolbox DDEX provider for this in VS 2012+)
+* Warn if Report Viewer 2010 is not installed
 
 **Bug fixes**
 
