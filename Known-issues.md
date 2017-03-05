@@ -6,48 +6,23 @@
 
 * [Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
-**Issue**
+**You cannot add a SQL Server Compact 4.0 connection**
 
-You get this error message:
+ * ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VS10_SQLCE_toolbx.jpg)
 
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolboxerror.png)
+* Check your About screen (Question mark icon) - the SQL Server Compact 4.0 runtime MSI must be installed. Download link above.
 
-(The Toolbox depends on this)
 
-**Solution**
+**Error: The given key was not present in the dictionary**
 
-Reinstall/Repair your SQL Server Compact 3.5 SP2 installation. Download link above.
 
-**Issue**
+* (http://hestia.typepad.com/flatlander/2010/08/fixing-the-server-explorer-the-given-key-was-not-present-in-the-dictionary-error.html)
 
-You cannot add a 4.0 connection:
+**CSV import produces garbled international characters**
 
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VS10_SQLCE_toolbx.jpg)
+* Make sure the .csv file is saved in UTF-8 format
 
-**Solution**
+**SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project**
 
-Check your About screen (Question mark icon) - the SQL Server Compact 4.0 runtime MSI must be installed. Download link above.
+* https://documentation.red-gate.com/display/SS1/Unsaved+documents+cannot+be+cut+or+copied+to+the+clipboard+from+the+Miscellaneous+Files+project 
 
-**Issue**
-
-The given key was not present in the dictionary 
-
-**Solution**
-
-(http://hestia.typepad.com/flatlander/2010/08/fixing-the-server-explorer-the-given-key-was-not-present-in-the-dictionary-error.html)
-
-**Issue**
-
-CSV import produces garbled international characters 
-
-**Solution**
-
-Make sure the .csv file is saved in UTF-8 format
-
-**Issue**
-
-SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project 
-
-**Solution**
-
-https://documentation.red-gate.com/display/SS1/Unsaved+documents+cannot+be+cut+or+copied+to+the+clipboard+from+the+Miscellaneous+Files+project 
