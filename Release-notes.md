@@ -2,9 +2,14 @@
 
 Daily build: [Visual Studio](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix) - [SQL Server Management Studio](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
+**Improvements**
+
+Errors running script commands now include the failing statement for SQLCE
+Reduce chances of OOM errors during Excel export from SQL Editor
+
 **Bug fixes**
 
-Export of geography and geometry columns from SQL Server did not work - now scripted as nvarchar(4000)
+Export of geography and geometry columns from SQL Server did not work (during test with AdventureWorks2014) - these data types are now scripted as nvarchar(4000)
 
 # Release 4.7.61 (March 1, 2017)
 
