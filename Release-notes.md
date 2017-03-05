@@ -9,7 +9,7 @@ Daily build: [Visual Studio 2012+](http://vsixgallery.com/extensions/41521019-e4
 
 **Bug fixes**
 
-Export of geography and geometry columns from SQL Server did not work (during test with AdventureWorks2014) - these data types are now scripted as nvarchar(4000)
+* Export of geography and geometry columns from SQL Server did not work (during test with AdventureWorks2014) - these data types are now scripted as nvarchar(4000)
 
 # Release 4.7.61 (March 1, 2017)
 
