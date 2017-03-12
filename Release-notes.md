@@ -4,11 +4,12 @@ Daily build: [Visual Studio 2012+](http://vsixgallery.com/extensions/41521019-e4
 
 **Improvements**
 
-* Errors running script commands now include the failing statement for SQLCE
+* Error messages when running script commands now include the failing statement for SQLCE
 * Reduce chances of OOM errors during Excel export from SQL Editor
 
 **Bug fixes**
 
+* Is was not possible to add a SQL Server connection using SQL Server authentication
 * Export of geography and geometry columns from SQL Server did not work (during test with AdventureWorks2014) - these data types are now scripted as nvarchar(4000)
 
 # Release 4.7.61 (March 1, 2017)
