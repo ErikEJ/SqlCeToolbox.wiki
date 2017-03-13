@@ -1,8 +1,15 @@
 [Menu options are grayed out](#menu-options-are-grayed-out)
+
 [You cannot add a SQL Server Compact 4.0 connection](#you-cannot-add-a-sql-server-compact-4-connection)
+
+[Error: The given key was not present in the dictionary](#error-the-given-key-was-not-present-in-the-dictionary)
+
+[CSV import produces garbled international characters](#csv-import-produces-garbled-international-characters)
+
+[SSMS error: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project](#ssms-error-message-unsaved-documents-cannot-be-cut-or-copied-to-the-clipboard-from-the-miscellaneous-files-project)
+
 [Menu options are grayed out](#menu-options-are-grayed-out)
-[Menu options are grayed out](#menu-options-are-grayed-out)
-[Menu options are grayed out](#menu-options-are-grayed-out)
+
 [Menu options are grayed out](#menu-options-are-grayed-out)
 
 ### Menu options are grayed out
@@ -20,15 +27,15 @@
 * Check your About screen (Question mark icon) - the SQL Server Compact 4.0 runtime MSI must be installed. Download link above.
 
 
-### Error: The given key was not present in the dictionary**
+### Error: The given key was not present in the dictionary
 
 * (http://hestia.typepad.com/flatlander/2010/08/fixing-the-server-explorer-the-given-key-was-not-present-in-the-dictionary-error.html)
 
-### CSV import produces garbled international characters**
+### CSV import produces garbled international characters
 
 * Make sure the .csv file is saved in UTF-8 format
 
-### SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project**
+### SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project
 
 * https://documentation.red-gate.com/display/SS1/Unsaved+documents+cannot+be+cut+or+copied+to+the+clipboard+from+the+Miscellaneous+Files+project 
 
