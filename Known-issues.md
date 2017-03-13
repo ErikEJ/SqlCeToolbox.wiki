@@ -1,5 +1,7 @@
+[Menu options are grayed out](#Menu-options-are-grayed-out)
 
-### Menu options are grayed out (unavailable)**
+
+### Menu options are grayed out
 
 * The Toolbox requires one of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file:
 
