@@ -1,6 +1,10 @@
 # Release vNext 
 
-Daily build: [Visual Studio 2012+](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix)  [SQL Server Management Studio 16.x/17.x](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
+Daily build: 
+
+[Visual Studio 2012and later](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix)  
+
+[SQL Server Management Studio 16.x/17.x](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
 **Improvements**
 
