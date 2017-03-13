@@ -8,9 +8,9 @@
 
 [SSMS error: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project](#ssms-error-message-unsaved-documents-cannot-be-cut-or-copied-to-the-clipboard-from-the-miscellaneous-files-project)
 
-[Menu options are grayed out](#menu-options-are-grayed-out)
+[Missing EDMX generation in latest Toolbox version](https://github.com/ErikEJ/SqlCeToolbox/issues/287)
 
-[Menu options are grayed out](#menu-options-are-grayed-out)
+[Using SQL Compact with MS Report Viewer DataSet](https://github.com/ErikEJ/SqlCeToolbox/issues/39)
 
 ### Menu options are grayed out
 
