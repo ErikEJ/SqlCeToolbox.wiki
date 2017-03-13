@@ -1,4 +1,5 @@
-**Menu options are grayed out (unavailable)**
+
+### Menu options are grayed out (unavailable)**
 
 * The Toolbox requires one of these SQL Server Compact runtime MSIs to be installed, if you want to connect to a SQL Server Compact database file:
 
@@ -6,23 +7,22 @@
 
 * [Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
-**You cannot add a SQL Server Compact 4.0 connection**
+### You cannot add a SQL Server Compact 4.0 connection**
 
  * ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VS10_SQLCE_toolbx.jpg)
 
 * Check your About screen (Question mark icon) - the SQL Server Compact 4.0 runtime MSI must be installed. Download link above.
 
 
-**Error: The given key was not present in the dictionary**
-
+### Error: The given key was not present in the dictionary**
 
 * (http://hestia.typepad.com/flatlander/2010/08/fixing-the-server-explorer-the-given-key-was-not-present-in-the-dictionary-error.html)
 
-**CSV import produces garbled international characters**
+### CSV import produces garbled international characters**
 
 * Make sure the .csv file is saved in UTF-8 format
 
-**SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project**
+### SSMS error message: Unsaved documents cannot be cut or copied to the clipboard from the Miscellaneous Files project**
 
 * https://documentation.red-gate.com/display/SS1/Unsaved+documents+cannot+be+cut+or+copied+to+the+clipboard+from+the+Miscellaneous+Files+project 
 
