@@ -1,5 +1,9 @@
-[Menu options are grayed out](#Menu-options-are-grayed-out)
-
+[Menu options are grayed out](#menu-options-are-grayed-out)
+[You cannot add a SQL Server Compact 4.0 connection](#you-cannot-add-a-sql-server-compact-4-connection)
+[Menu options are grayed out](#menu-options-are-grayed-out)
+[Menu options are grayed out](#menu-options-are-grayed-out)
+[Menu options are grayed out](#menu-options-are-grayed-out)
+[Menu options are grayed out](#menu-options-are-grayed-out)
 
 ### Menu options are grayed out
 
@@ -9,7 +13,7 @@
 
 * [Download 4.0 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
-### You cannot add a SQL Server Compact 4.0 connection**
+### You cannot add a SQL Server Compact 4 connection
 
  * ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VS10_SQLCE_toolbx.jpg)
 
