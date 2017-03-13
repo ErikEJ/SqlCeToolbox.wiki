@@ -6,6 +6,11 @@ Daily build:
 
 [SQL Server Management Studio 16.x/17.x](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
+**New features**
+
+* EF Core model code generation: Added option to install the provider NuGet package
+* EF Core model code generation: Added option to choose what to generate (DbContext/EntityTypes/both)
+
 **Improvements**
 
 * Error messages when running script commands now include the failing statement for SQLCE
