@@ -11,6 +11,7 @@
 **Bug fixes**
 
 * The SQL Server Compact DDEX provider (for Server Explorer integration) was not present after updates/install
+* The displayed query duration was wrong
 
 # Release 4.7.78 (March 17, 2017)
 
