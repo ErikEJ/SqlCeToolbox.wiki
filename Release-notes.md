@@ -17,6 +17,7 @@
 * The SQL Server Compact 4.0 DDEX provider (for Server Explorer integration) was not present after updates/install
 * The query duration displayed in the Query Editor was wrong
 * Fix potential "invalid cast exception" in code generation
+* Make About dialog more robust
 
 # Release 4.7.78 (March 17, 2017)
 
