@@ -4,7 +4,7 @@
 
 [SQL Server Management Studio 16.x/17.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
-#Release 4.7.78 (March 26, 2017)
+# Release 4.7.78 (March 26, 2017)
 
 **New features**
 
