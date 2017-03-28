@@ -4,6 +4,10 @@
 
 [SQL Server Management Studio 16.x/17.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
+**Bug fixes**
+
+* Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
+
 # Release 4.7.87 (March 26, 2017)
 
 **New features**
