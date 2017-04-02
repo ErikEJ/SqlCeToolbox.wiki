@@ -7,6 +7,7 @@
 **Bug fixes**
 
 * Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
+* Remove warning re DDEX 3.5 provider from Connection dialog
 
 # Release 4.7.87 (March 26, 2017)
 
