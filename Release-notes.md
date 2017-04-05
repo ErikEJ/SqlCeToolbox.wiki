@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Improve experience for numeric columns in the table designer
 * Improve feedback with progress bar during large export/import
 * Clean up temp files during large export/import
 
@@ -16,7 +17,6 @@
 
 * Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
 * Remove warning re DDEX 3.5 provider from Connection dialog
-* Improve experience for numeric columns in the table designer
 * Avoid opening new tabs in Debug mode
 * [SSMS] Some databases in SSMS Object Explorer were not shown in the Toolbox
 
