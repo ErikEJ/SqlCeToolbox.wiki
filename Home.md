@@ -34,6 +34,6 @@ The Toolbox is open source and welcomes any contribution.
 
 # Building and debugging
 
-In order to build the source code, use Visual Studio 2015. You will also need the SQL Server Compact 3.5 SP2 and 4.0 runtimes installed. To debug, make VsToolbox the startup project, and ensure your build configuration is Debug, x86 (not AnyCPU)
+In order to build the source code, use Visual Studio 2017. You will also need the SQL Server Compact 3.5 SP2 and 4.0 runtimes installed. To debug, make VsToolbox the startup project, and ensure your build configuration is Debug, x86 (not AnyCPU)
 
 
