@@ -12,6 +12,7 @@
 * Improve experience for numeric columns in the table designer
 * Improve feedback with progress bar during large export/import
 * Clean up temp files during large export/import
+* Made difference between EF Core / EF6 menu items clearer
 
 **Bug fixes**
 
