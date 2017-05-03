@@ -17,6 +17,7 @@
 
 **Bug fixes**
 
+* SQLite defaults were not scripted
 * Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
 * Remove warning re DDEX 3.5 provider from Connection dialog
 * Avoid opening new tabs in Debug mode
