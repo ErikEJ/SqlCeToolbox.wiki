@@ -5,6 +5,7 @@
 [SQL Server Management Studio 16.x/17.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
 **New features**
+* SQLite DDEX provider for use with EF6 added (due to lack of support for VS 2017 from System.Data.SQLite)
 * [SSMS] Add SQLite Toolbox context menu to databases in SSMS 17 Object Explorer (experimental/flaky)
 
 **Improvements**
