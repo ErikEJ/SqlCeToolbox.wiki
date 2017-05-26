@@ -22,6 +22,7 @@
 * Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
 * Remove warning re DDEX 3.5 provider from Connection dialog
 * Avoid opening new tabs in Debug mode
+* Improve resiliency for invalid SQL Server connections
 * [SSMS] Some databases in SSMS Object Explorer were not shown in the Toolbox
 
 # Release 4.7.87 (March 26, 2017)
