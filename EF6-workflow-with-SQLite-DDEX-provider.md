@@ -5,11 +5,11 @@
 
 **1. Install latest Toolbox**
 
-(daily build) https://github.com/ErikEJ/SqlCeToolbox/wiki/Release-notes  
+Once per Visual Studio edition (daily build at https://github.com/ErikEJ/SqlCeToolbox/wiki/Release-notes )
  
 **2. Install SQLite in GAC**
 
-Download sqlite-netFx46-setup-bundle-x86-2015-1.0.105.1.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
+Once per machine. Download sqlite-netFx46-setup-bundle-x86-2015-1.0.105.1.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
  
 Select "Full Installation"
 
@@ -19,7 +19,7 @@ Select: Install the assemblies into the global assembly cache" (VS Designer comp
 
 **3. Install System.Data.Sqlite NuGet package**
 
-Packages.config should look like this:
+Install in each project. Packages.config should look like this:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
