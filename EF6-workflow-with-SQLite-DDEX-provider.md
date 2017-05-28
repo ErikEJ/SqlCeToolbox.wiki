@@ -54,7 +54,7 @@ App.config should look like this:
 </configuration>
 ```
 
-4. Run Entity Data Model Wizard
+**4. Run Entity Data Model Wizard**
 
 Add, New Item, Data, ADO.NET Entity Data Model
 
