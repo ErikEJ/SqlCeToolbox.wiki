@@ -12,6 +12,7 @@
 Download sqlite-netFx46-setup-bundle-x86-2015-1.0.105.1.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
  
 Select "Full Installation"
+
 Select: Install the assemblies into the global assembly cache" (VS Designer components not required)
 
 ![sqliteddex2](https://cloud.githubusercontent.com/assets/4169187/26527607/9d7ecd16-4397-11e7-90f2-0fd77c3e3afc.png)
