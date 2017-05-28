@@ -3,7 +3,7 @@
 * Install SQLite EF provider in project
 * Run EDM Wizard
 
-**1. Install latest Toolbox **
+**1. Install latest Toolbox**
 
 (daily build) https://github.com/ErikEJ/SqlCeToolbox/wiki/Release-notes  
  
