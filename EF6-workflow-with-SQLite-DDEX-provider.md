@@ -19,7 +19,7 @@ Select: Install the assemblies into the global assembly cache" (VS Designer comp
 
 **3. Install System.Data.Sqlite NuGet package**
 
-Install in each project. Packages.config should look like this:
+Install in each project. Build project. Packages.config should look like this:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
