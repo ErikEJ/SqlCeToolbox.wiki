@@ -8,11 +8,11 @@ This approach has a number of disadvantages, however:
 
 Simply connect to a SQL Server, SQLite or SQL Server Compact database in the Toolbox, right click and select "Generate Code", "Add EF Core Model to current project"
 
-TODO: Add image
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng1.png)
 
 In the first dialog, you can choose which tables to include in your model, and you can save or load the list of tables from a text file.
 
-TODO: Add image
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng2.png)
 
 In the second dialog, you can choose 
 
