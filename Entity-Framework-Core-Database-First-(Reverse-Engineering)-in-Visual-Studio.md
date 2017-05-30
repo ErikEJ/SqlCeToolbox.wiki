@@ -25,7 +25,4 @@ In the second dialog, you can choose
 
 Click OK, and C# code with the desired options will be generated in the current project
 
-
-
-
-
+[See a small video demonstrating the workflow](https://twitter.com/ErikEJ/status/834405829889638402)
