@@ -2,7 +2,7 @@ EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext s
 
 This approach has a number of disadvantages, however:
 - You must add design time components to your project, that you can easily end up deplying to production, thus increasing your app footprint (size) for no reason
-- It is not easy to specify which tables to scaffold, and there is no easy way to only generate only entity or DbContext classes.
+- It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity (POCO) or DbContext classes.
 
 "SQLite Toolbox" offers a simple UI, that solves these issues in a simple manner.
 
