@@ -8,6 +8,24 @@ This approach has a number of disadvantages, however:
 
 Simply connect to a SQL Server, SQLite or SQL Server Compact database in the Toolbox, right click and select "Generate Code", "Add EF Core Model to current project"
 
+TODO: Add image
+
+In the first dialog, you can choose which tables to include in your model, and you can save or load the list of tables from a text file.
+
+TODO: Add image
+
+In the second dialog, you can choose 
+
+* the name of the DbContext class
+* the namespace to be used
+* optional subfolder path in the project (for example Model)
+* whether to generate both DbContext and entity (POCO) classes
+* to use DataAnnotations rather than the fluent API (as much as possible)
+* optionally add the relevant EF Core packages to the project
+
+Click OK, and C# code with the desired options will be generated in the current project
+
+
 
 
 
