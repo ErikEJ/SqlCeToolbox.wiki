@@ -20,6 +20,11 @@ The Toolbox requires one (or both) of these SQL Server Compact runtime MSIs to b
 
 If you would like more information about using the Toolbox, you can [watch a 32 minute demo video (version 4, mainly SQLite)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/SQL-Server-Compact-and-SQLite-Toolbox) or [watch a 25 minute demo video (version 2.6 (SQL Compact)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-Toolbox-SQL-Server-Compact-Toolbox) on Channel 9, or you can download an overview e-book [Building Standalone Data-Driven Applications using SQL Server Compact 4.0](http://www.c-sharpcorner.com/ebooks/free/54/building-standalone-data-driven-applications-using-sql-serve.aspx). I also have a number of [feature blog posts](http://erikej.blogspot.dk/2010/07/content-overview.html) available.
 
+I have three wiki posts on Entity Framework code generation with help from the Toolbox:
+- [EF6 workflow with SQLite DDEX provider](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider)
+- [Entity Framework Core Database First (Reverse Engineering) in Visual Studio](https://github.com/ErikEJ/SqlCeToolbox/wiki/Entity-Framework-Core-Database-First-(Reverse-Engineering)-in-Visual-Studio)
+- [EntityFramework Reverse POCO Code First Generator](https://github.com/ErikEJ/SqlCeToolbox/wiki/EntityFramework-Reverse-POCO-Code-First-Generator)
+
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSToolbox2_1.png)
 [Demo video on Channel 9 (version 4.0)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/SQL-Server-Compact-and-SQLite-Toolbox)
 
