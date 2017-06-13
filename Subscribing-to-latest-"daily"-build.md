@@ -3,6 +3,8 @@ Visual Studio is capable of subscribing to extension feeds, so you will be notif
 
 The daily build is available on [Open VSIX gallery](http://VSIXgallery.com)
 
+You can install the [VSIX Gallery Nightly builds extension](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.VSIXGallery-nightlybuilds) and skip the manual process below.
+
 ## Feed URL
 
 The URL for the Visual Studio Toolbox feed is: http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
