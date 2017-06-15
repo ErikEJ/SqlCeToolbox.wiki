@@ -17,7 +17,7 @@
 * Various refactoring of menu item classes
 
 **Bug fixes**
-* SQL Server schema name should be included by default
+
 * SQLite defaults were not scripted
 * SQLite triggers were not scripted
 * Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
