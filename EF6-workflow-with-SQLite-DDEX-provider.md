@@ -59,7 +59,7 @@ App.config should look like this:
 
 **4. Run Entity Data Model Wizard**
 
-Add, New Item, Data, ADO.NET Entity Data Model
+Add, New Item, Data, ADO.NET Entity Data Model. Choose "EF Designer from Database" or "Code First from Database"
 
 Use "SQLite Provider (Simple for EF6 by ErikEJ)" when creating a connection to your SQLite database file.
 
