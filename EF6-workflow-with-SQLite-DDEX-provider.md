@@ -17,6 +17,8 @@ Select "Full Installation"
 
 Select: Install the assemblies into the global assembly cache" (VS Designer components not required)
 
+**Restart Visual Studio**
+
 ![sqliteddex2](https://cloud.githubusercontent.com/assets/4169187/26527607/9d7ecd16-4397-11e7-90f2-0fd77c3e3afc.png)
 
 **3. Install System.Data.Sqlite NuGet package**
