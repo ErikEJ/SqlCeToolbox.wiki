@@ -11,7 +11,7 @@ Once per Visual Studio edition (daily build at https://github.com/ErikEJ/SqlCeTo
  
 **2. Install SQLite in GAC**
 
-Once per machine. Download sqlite-netFx46-setup-bundle-x86-2015-1.0.105.1.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
+Once per machine. Download sqlite-netFx46-setup-bundle-x86-2015-1.0.105.2.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
  
 Select "Full Installation"
 
@@ -21,16 +21,16 @@ Select: Install the assemblies into the global assembly cache" (VS Designer comp
 
 **3. Install System.Data.Sqlite NuGet package**
 
-Install in each project. Build project. Packages.config should look like this:
+Install in each project. Make sure to install the same version as the tools package above! Build project. Packages.config should look like this:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
   <package id="EntityFramework" version="6.1.3" targetFramework="net461" />
-  <package id="System.Data.SQLite" version="1.0.105.1" targetFramework="net461" />
-  <package id="System.Data.SQLite.Core" version="1.0.105.1" targetFramework="net461" />
-  <package id="System.Data.SQLite.EF6" version="1.0.105.1" targetFramework="net461" />
-  <package id="System.Data.SQLite.Linq" version="1.0.105.1" targetFramework="net461" />
+  <package id="System.Data.SQLite" version="1.0.105.2" targetFramework="net461" />
+  <package id="System.Data.SQLite.Core" version="1.0.105.2" targetFramework="net461" />
+  <package id="System.Data.SQLite.EF6" version="1.0.105.2" targetFramework="net461" />
+  <package id="System.Data.SQLite.Linq" version="1.0.105.2" targetFramework="net461" />
 </packages>
 ```
 
