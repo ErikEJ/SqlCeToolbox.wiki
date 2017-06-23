@@ -11,6 +11,7 @@
 **Improvements**
 
 * SQLite triggers were not scripted
+* SQLite views - add "Script as SELECT"
 * Improve experience for numeric columns in the table designer
 * Improve feedback with progress bar during large export/import
 * Clean up temp files during large export/import
