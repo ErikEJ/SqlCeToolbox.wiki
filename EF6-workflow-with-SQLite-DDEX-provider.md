@@ -23,9 +23,9 @@ Select: Install the assemblies into the global assembly cache" (VS Designer comp
 
 Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog:
 
-![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
-
 ![sqliteddex4](https://user-images.githubusercontent.com/4169187/27509098-1967848c-58f5-11e7-937e-1a1236cd560e.png)
+
+![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
 
 **3. Install System.Data.Sqlite NuGet package**
 
