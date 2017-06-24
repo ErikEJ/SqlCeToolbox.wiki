@@ -17,9 +17,15 @@ Select "Full Installation"
 
 Select: Install the assemblies into the global assembly cache" (VS Designer components not required)
 
+![sqliteddex2](https://cloud.githubusercontent.com/assets/4169187/26527607/9d7ecd16-4397-11e7-90f2-0fd77c3e3afc.png)
+
 **Restart Visual Studio**
 
+Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog:
+
 ![sqliteddex2](https://cloud.githubusercontent.com/assets/4169187/26527607/9d7ecd16-4397-11e7-90f2-0fd77c3e3afc.png)
+
+![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
 
 **3. Install System.Data.Sqlite NuGet package**
 
