@@ -10,8 +10,8 @@
 
 **Improvements**
 
-* SQLite triggers were not scripted
-* SQLite views - add "Script as SELECT"
+* SQLite triggers were not scripted - thanks (mwallnoefer)[https://github.com/mwallnoefer]
+* SQLite views - add "Script as SELECT"  - thanks (mwallnoefer)[https://github.com/mwallnoefer]
 * Improve experience for numeric columns in the table designer
 * Improve feedback with progress bar during large export/import
 * Clean up temp files during large export/import
@@ -20,7 +20,7 @@
 
 **Bug fixes**
 
-* SQLite defaults were not scripted
+* SQLite defaults were not scripted  - thanks (mwallnoefer)[https://github.com/mwallnoefer]
 * Toolbox and About dialog crashing in VS 2017 when SQL Compact installation is broken
 * Remove warning re DDEX 3.5 provider from Connection dialog
 * Avoid opening new tabs in Debug mode
