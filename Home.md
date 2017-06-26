@@ -35,7 +35,7 @@ I have three wiki posts on Entity Framework code generation with help from the T
 
 If you encounter a bug or have a feature request, please use the [Issue Tracker](https://github.com/ErikEJ/SqlCeToolbox/issues/new)
 
-The Toolbox is open source and welcomes any contribution.
+The Toolbox is open source and welcomes any contribution. There are a number of issues in the [Backlog](https://github.com/ErikEJ/SqlCeToolbox/issues?q=is%3Aissue+milestone%3ABacklog+is%3Aclosed) that the project needs help with!
 
 # Building and debugging
 
