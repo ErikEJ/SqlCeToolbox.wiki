@@ -11,6 +11,8 @@
 **Bug fixes**
 * Made getting font for SQL editor more robust (discovered via App Insights)
 * Fix potential SQLite PK scripting bug
+* Revert: Avoid opening new tabs in Debug mode #321 
+* Remove Connection was not working in many cases
 
 # Release 4.7.198 (June 24, 2017)
 
