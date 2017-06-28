@@ -9,6 +9,11 @@
 **Improvements**
 
 **Bug fixes**
+
+# Release 4.7.210 (June 28, 2017)
+
+**Bug fixes**
+
 * Made getting font for SQL editor more robust (discovered via App Insights)
 * Fix potential SQLite PK scripting bug
 * Revert: Avoid opening new tabs in Debug mode #321 
