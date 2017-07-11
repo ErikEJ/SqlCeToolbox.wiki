@@ -1,4 +1,4 @@
-The System.Data.SQLite provider does not support Visual Studio 2017. This post describes how to work with SQLite and Entity Framwork 6 using the "SQLite Toolbox" DDEX provider for EF6.
+The System.Data.SQLite provider does not support Visual Studio 2017. This post describes how to work with SQLite and Entity Framework 6 using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets.
 
 * Install Toolbox
 * Install SQLite in GAC
