@@ -9,7 +9,8 @@
 **Improvements**
 
 **Bug fixes**
-"Add Connections from Solution" was disabled when SQL Compact was not installed
+
+* "Add Connections from Solution" was disabled when SQL Compact was not installed
 
 # Release 4.7.210 (June 28, 2017)
 
