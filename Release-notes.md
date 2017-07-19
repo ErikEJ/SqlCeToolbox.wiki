@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Update "Remove broken Connections" to better support SQLite
+
 **Bug fixes**
 
 * "Add Connections from Solution" was disabled when SQL Compact was not installed
