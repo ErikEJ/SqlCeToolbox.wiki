@@ -13,6 +13,8 @@
 **Bug fixes**
 
 * "Add Connections from Solution" was disabled when SQL Compact was not installed
+* Index statistics should never be scripted for SQLite indexes
+* SQLite "DROP INDEX" syntax was wrong
 
 # Release 4.7.210 (June 28, 2017)
 
