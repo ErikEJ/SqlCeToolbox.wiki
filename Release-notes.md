@@ -12,6 +12,7 @@
 
 **Bug fixes**
 
+* Prevent crash on load when DDEX configuration was invalid
 * "Add Connections from Solution" was disabled when SQL Compact was not installed
 * Index statistics should never be scripted for SQLite indexes - thanks [mwallnoefer](https://github.com/mwallnoefer)
 * SQLite "DROP INDEX" syntax was wrong - thanks [mwallnoefer](https://github.com/mwallnoefer)
