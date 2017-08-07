@@ -8,6 +8,12 @@
 
 **Improvements**
 
+**Bug fixes**
+
+# Release 4.7.232 (August 8, 2017)
+
+**Improvements**
+
 * Update "Remove broken Connections" to better support SQLite
 
 **Bug fixes**
