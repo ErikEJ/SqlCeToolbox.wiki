@@ -10,6 +10,8 @@
 
 **Bug fixes**
 
+* Error during Server Export (IOException: The handle is invald( fixed 
+
 # Release 4.7.232 (August 8, 2017)
 
 **Improvements**
