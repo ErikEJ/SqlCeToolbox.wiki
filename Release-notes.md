@@ -10,6 +10,18 @@
 
 **Bug fixes**
 
+# Release 4.7.234 (August 11, 2017)
+
+[Visual Studio 2012 and later (daily build)](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix)  
+
+[SQL Server Management Studio 16.x/17.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
+
+**New features**
+
+**Improvements**
+
+**Bug fixes**
+
 * Error during Server Export (IOException: The handle is invalid) fixed 
 
 # Release 4.7.232 (August 8, 2017)
