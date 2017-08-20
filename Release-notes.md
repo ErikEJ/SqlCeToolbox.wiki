@@ -8,10 +8,11 @@
 
 **Improvements**
 
-* Download count in About dialog fixed
 * Added new 3.5 value to SQL CE version detector range 
 
 **Bug fixes**
+
+* Download count in About dialog fixed
 
 # Release 4.7.234 (August 11, 2017)
 
