@@ -24,8 +24,6 @@ Then connect to a new or existing SQL Compact or SQLite database file
 
 ![image](https://user-images.githubusercontent.com/4169187/29608936-edcdece6-87f5-11e7-984b-920d418ed67e.png)
 
-![image](https://user-images.githubusercontent.com/4169187/29609154-9859f7f4-87f6-11e7-8b58-891f823a1644.png)
-
 Open a New Query window
 
 ![image](https://user-images.githubusercontent.com/4169187/29608994-179d528c-87f6-11e7-85fa-c489c1dbb813.png)
