@@ -6,7 +6,7 @@
 
 **New features**
 
-Support for the IntegratedShell VS edition, including SSDT 15.3 https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt 
+Support for the IntegratedShell VS edition, including (SSDT 15.3)[https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt]
 
 **Improvements**
 
