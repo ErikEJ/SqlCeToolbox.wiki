@@ -1,1 +1,1 @@
-## This is the laning page for EF Core Power Tools!
+## This is the landing page for EF Core Power Tools!
