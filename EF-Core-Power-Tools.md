@@ -1,6 +1,6 @@
 Preview of useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
       
-### Reverse Engineer Code First - Generates POCO classes, derived DbContext and mapping for an existing database.
+### Reverse Engineer - Generates POCO classes, derived DbContext and mapping for an existing database.
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
 
@@ -8,7 +8,7 @@ This approach has a number of disadvantages, however:
 - You must add design time components to your project, that you can easily end up deploying to production, thus increasing your app footprint (size) for no reason
 - It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity (POCO) or DbContext classes.
 
-### Reverse Engineer Code First - workflow
+### Reverse Engineer - workflow
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer"
 
