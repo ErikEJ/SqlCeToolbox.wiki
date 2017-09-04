@@ -12,7 +12,7 @@ This approach has a number of disadvantages, however:
 
 ### Reverse Engineer - workflow
 
-Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer"
+Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
 Connect to a SQL Server or SQLite database (SQL Compact coming soon).
 
