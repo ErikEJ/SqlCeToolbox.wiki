@@ -1,4 +1,6 @@
 Preview of useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
+
+You can download the daily build from [VSIX Gallery](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
       
 ### Reverse Engineer - Generates POCO classes, derived DbContext and mapping for an existing database.
 
