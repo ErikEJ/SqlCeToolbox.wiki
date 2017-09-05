@@ -16,6 +16,8 @@ Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reve
 
 Connect to a SQL Server or SQLite database (SQL Compact coming soon).
 
+In order to use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac)
+
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng1.png)
 
 Then you can choose which tables to include in your model, and you can save or load the list of tables from a text file.
