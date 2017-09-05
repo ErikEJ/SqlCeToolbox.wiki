@@ -5,11 +5,11 @@
 * Install SQLite EF provider in project
 * Run EDM Wizard
 
-### Install latest Toolbox**
+### Install latest Toolbox
 
 Once per Visual Studio edition (daily build at https://github.com/ErikEJ/SqlCeToolbox/wiki/Release-notes )
  
-### Install SQLite in GAC**
+### Install SQLite in GAC
 
 Once per machine. Download sqlite-netFx46-setup-bundle-x86-2015-1.0.105.2.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
  
@@ -27,7 +27,7 @@ Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog
 
 ![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
 
-###  Install System.Data.Sqlite NuGet package**
+###  Install System.Data.Sqlite NuGet package
 
 Install in each project. Make sure to install the same version as the tools package above! Build project. Packages.config should look like this:
 
@@ -65,7 +65,7 @@ App.config should look like this:
 </configuration>
 ```
 
-### Run Entity Data Model Wizard**
+### Run Entity Data Model Wizard
 
 Add, New Item, Data, ADO.NET Entity Data Model. Choose "EF Designer from Database" or "Code First from Database"
 
