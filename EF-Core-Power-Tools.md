@@ -2,7 +2,7 @@ Preview of useful design-time DbContext features, added to the Visual Studio Sol
 
 You can download the daily build from [VSIX Gallery](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
       
-### Reverse Engineer - Generates POCO classes, derived DbContext and mapping for an existing database.
+## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database.
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
 
@@ -37,4 +37,8 @@ In the second dialog, you can choose
 * optionally add the relevant EF Core packages to the project
 
 Click OK, and C# code with the desired options will be generated in the current project
+
+## View Model as Text
+
+Right click a .cs file containing a derived DbContext, and select "EF Core Power Tools" - "View Model as Text" to generate a textual representation of your model as described in the [blog post from Arthur Vickers](https://blog.oneunicorn.com/2016/11/17/ef-core-1-1-looking-at-your-model-in-the-debug) 
 
