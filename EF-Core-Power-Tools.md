@@ -42,6 +42,18 @@ Click OK, and C# code with the desired options will be generated in the current 
 
 Right click a .cs file containing a derived DbContext, and select "EF Core Power Tools" - "View DbContext Model as Graph" to generate a graphical representation of your model. 
 
+If you get errors using this feature, I provide an alternate approach: You can install the NuGet package ErikEJ.EntityFrameworkCore.DgmlBuilder (currently in pre release), and add code like this to create the diagram:
+
+````csharp
+    using (var myContext = new MyDbContext())
+    {
+        var dgml = myContext.AsDgmlView();
+        var path = Path.GetTempFileName() + ".dgml";
+        File.WriteAllText(path, dgml, Encoding.UTF8);
+        Process.Start(path);
+    }
+````
+
 ## View DbContext Model as Text
 
 Right click a .cs file containing a derived DbContext, and select "EF Core Power Tools" - "View Model as Text" to generate a textual representation of your model as described in the [blog post from Arthur Vickers](https://blog.oneunicorn.com/2016/11/17/ef-core-1-1-looking-at-your-model-in-the-debug) 
