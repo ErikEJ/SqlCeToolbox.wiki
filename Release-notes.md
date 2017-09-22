@@ -10,7 +10,8 @@ Support for the IntegratedShell VS edition, including [SSDT 15.3](https://docs.m
 
 **Improvements**
 
-* Added new 3.5 value to SQL CE version detector range 
+* Added new 3.5 value to SQL CE version detector range
+* Removed EF Core Reverse Engineer, use "EF Core Power Tools" to get the latest and greatest
 
 **Bug fixes**
 
