@@ -44,6 +44,8 @@ Click OK, and C# code with the desired options will be generated in the current 
 
 This menu item installs a NuGet package, that adds the AsDgml() extension method to any derived DbContext. 
 
+The method will create a DGML graph of your DbContext Model, that you can view in the Visual Studio DGML viewer.
+
 You can add code like this to in a Unit Test or similar to create the diagram:
 
 ````csharp
