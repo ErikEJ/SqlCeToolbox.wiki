@@ -55,7 +55,6 @@ You can add code like this to in a Unit Test or similar to create the diagram:
     }
 ````
 
-## View DbContext Model as Text
+## View Database Schema as Graph
 
-Right click a .cs file containing a derived DbContext, and select "EF Core Power Tools" - "View Model as Text" to generate a textual representation of your model as described in the [blog post from Arthur Vickers](https://blog.oneunicorn.com/2016/11/17/ef-core-1-1-looking-at-your-model-in-the-debug) 
-
+Allows you to generate a DGML graph of your database schema, and display in the Visual Studio DGML viewer.
