@@ -1,5 +1,7 @@
 Preview of useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
 
+![pt](https://user-images.githubusercontent.com/4169187/30810384-45b42316-a205-11e7-851a-a1934d584632.png)
+
 You can download the daily build from [VSIX Gallery](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
       
 ## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database.
@@ -38,18 +40,17 @@ In the second dialog, you can choose
 
 Click OK, and C# code with the desired options will be generated in the current project
 
-## View DbContext Model as Graph
+## Add AsDgml() extension method
 
-Right click a .cs file containing a derived DbContext, and select "EF Core Power Tools" - "View DbContext Model as Graph" to generate a graphical representation of your model. 
+This menu item installs a NuGet package, that adds the AsDgml() extension method to any derived DbContext. 
 
-If you get errors using this feature, I provide an alternate approach: You can install the NuGet package [ErikEJ.EntityFrameworkCore.DgmlBuilder](https://www.nuget.org/packages/ErikEJ.EntityFrameworkCore.DgmlBuilder/) (currently in pre release), and add code like this to create the diagram:
+You can add code like this to in a Unit Test or similar to create the diagram:
 
 ````csharp
     using (var myContext = new MyDbContext())
     {
-        var dgml = myContext.AsDgml();
         var path = Path.GetTempFileName() + ".dgml";
-        File.WriteAllText(path, dgml, Encoding.UTF8);
+        File.WriteAllText(path, myContext.AsDgml(), Encoding.UTF8);
         Process.Start(path);
     }
 ````
