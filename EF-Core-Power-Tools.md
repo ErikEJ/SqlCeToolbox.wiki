@@ -4,7 +4,7 @@ Download the daily build from [VSIX Gallery](http://vsixgallery.com/extensions/f
 
 ![pt](https://user-images.githubusercontent.com/4169187/30810384-45b42316-a205-11e7-851a-a1934d584632.png)
       
-## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database.
+## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
 
