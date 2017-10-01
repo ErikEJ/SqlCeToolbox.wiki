@@ -2,7 +2,7 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 
 Download the daily build from [VSIX Gallery](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
-![pt](https://user-images.githubusercontent.com/4169187/30810384-45b42316-a205-11e7-851a-a1934d584632.png)
+![pt](https://user-images.githubusercontent.com/4169187/31057816-fc9a2778-a6e8-11e7-9407-5d617a514f03.png)
       
 ## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database
 
@@ -39,6 +39,10 @@ In the second dialog, you can choose
 * optionally add the relevant EF Core packages to the project
 
 Click OK, and C# code with the desired options will be generated in the current project
+
+## Add DbContext Model Graph (experimental)
+
+Adds a DGML graph of the DbContext(s) in you project - currently only works for full .NET Framework projects
 
 ## Add AsDgml() extension method
 
