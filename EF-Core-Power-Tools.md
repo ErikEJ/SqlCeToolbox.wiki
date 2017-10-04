@@ -42,7 +42,7 @@ Click OK, and C# code with the desired options will be generated in the current 
 
 ## Add DbContext Model Graph (experimental)
 
-Adds a DGML graph of the DbContext(s) in you project - currently only works for full .NET Framework projects
+Adds a DGML graph of the DbContext(s) in you project - works for full .NET Framework and .NET Core projects
 
 ## Add AsDgml() extension method
 
@@ -64,3 +64,4 @@ You can add code like this to in a Unit Test or similar to create the diagram:
 ## View Database Schema as Graph
 
 Allows you to generate a DGML graph of your database schema, and display in the Visual Studio DGML viewer.
+
