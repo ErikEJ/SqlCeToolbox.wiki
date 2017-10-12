@@ -65,7 +65,7 @@ You can add code like this to in a Unit Test or similar to create the diagram:
     }
 ````
 
-[This code sample demonstrates using AsDgml to generate a dgml of the context when you visit a controller](https://gist.github.com/redwards510/a26276218be2b9d104e5e590ebed5b92).
+[This code sample demonstrates using AsDgml to generate a dgml of the context when you visit a ASP.NET Core controller](https://gist.github.com/redwards510/a26276218be2b9d104e5e590ebed5b92).
 
 ## View Database Schema as Graph
 
