@@ -65,6 +65,8 @@ You can add code like this to in a Unit Test or similar to create the diagram:
     }
 ````
 
+[This code sample demonstrates using AsDgml to generate a dgml of the context when you visit a controller](https://gist.github.com/redwards510/a26276218be2b9d104e5e590ebed5b92).
+
 ## View Database Schema as Graph
 
 Allows you to generate a DGML graph of your database schema, and display in the Visual Studio DGML viewer.
