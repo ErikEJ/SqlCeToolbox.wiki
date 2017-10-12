@@ -44,6 +44,10 @@ Click OK, and C# code with the desired options will be generated in the current 
 
 Adds a DGML graph of the DbContext(s) in you project - works for full .NET Framework and .NET Core projects
 
+## View DbContext Model DDL SQL (experimental)
+
+Allows you to view the SQL CREATE script in order to create the current DbContext Model
+
 ## Add AsDgml() extension method
 
 This menu item installs a NuGet package, that adds the AsDgml() extension method to any derived DbContext. 
