@@ -40,13 +40,13 @@ In the second dialog, you can choose
 
 Click OK, and C# code with the desired options will be generated in the current project
 
-## Add DbContext Model Graph (experimental)
+## Add DbContext Model Graph
 
-Adds a DGML graph of the DbContext(s) in you project - works for full .NET Framework and .NET Core projects
+Adds a DGML graph of the DbContext(s) in you project, that allows you to inspect the relationships and properties on your DbContext Model.
 
-## View DbContext Model DDL SQL (experimental)
+## View DbContext Model DDL SQL
 
-Allows you to view the SQL CREATE script in order to create the current DbContext Model
+Allows you to view the SQL CREATE script in order to create the current DbContext Model.
 
 ## Add AsDgml() extension method
 
