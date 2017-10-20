@@ -48,6 +48,15 @@ Adds a DGML graph of the DbContext(s) in you project, that allows you to inspect
 
 Allows you to view the SQL CREATE script in order to create the current DbContext Model.
 
+You cannot use the two above features with .NET Standard 2.0 libraries, the following workarounds are available:
+a: Target .NET Core 2.0 also:
+    
+    <TargetFrameworks>netcoreapp2.0;netstandard2.0</TargetFrameworks>
+
+(Notice the added "s"!) - TargetFrameworks
+
+b: Use the AsDgml() extension method described below.
+
 ## Add AsDgml() extension method
 
 This menu item installs a NuGet package, that adds the AsDgml() extension method to any derived DbContext. 
@@ -70,4 +79,3 @@ You can add code like this to in a Unit Test or similar to create the diagram:
 ## View Database Schema as Graph
 
 Allows you to generate a DGML graph of your database schema, and display in the Visual Studio DGML viewer.
-
