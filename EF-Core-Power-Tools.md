@@ -53,7 +53,7 @@ a: Target .NET Core 2.0 also:
     
     <TargetFrameworks>netcoreapp2.0;netstandard2.0</TargetFrameworks>
 
-(Notice the added "s"!) - TargetFrameworks
+(Notice the added "s"!) - TargetFramework**s**
 
 b: Use the AsDgml() extension method described below.
 
