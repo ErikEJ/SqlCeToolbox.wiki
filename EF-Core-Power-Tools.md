@@ -51,7 +51,7 @@ Allows you to view the SQL CREATE script in order to create the current DbContex
 You cannot use the two above features with .NET Standard 2.0 libraries, the following workarounds are available:
 - Target .NET Core 2.0 also:
     
-    <TargetFrameworks>netcoreapp2.0;netstandard2.0</TargetFrameworks>
+`    <TargetFrameworks>netcoreapp2.0;netstandard2.0</TargetFrameworks>`
 
 (Notice the added "s"!) - TargetFramework**s**
 
