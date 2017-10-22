@@ -1,10 +1,12 @@
 Useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
 
-[Download the daily build from VSIX Gallery](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
-
-[Watch a demo video on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
+[Watch a demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
 ![pt](https://user-images.githubusercontent.com/4169187/31498826-533d03de-af63-11e7-99ca-985a3b21b709.png)
+
+Download from [Visual Studio MarketPlace](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
+
+[Download the daily build from VSIX Gallery](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
       
 ## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database
 
