@@ -20,7 +20,7 @@ This approach has a number of disadvantages, however:
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
-Connect to a SQL Server or SQLite database (SQL Compact coming soon).
+Connect to a SQL Server, SQLite or SQL Server Compact database.
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efreveng1.png)
 
