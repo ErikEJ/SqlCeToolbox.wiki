@@ -6,7 +6,7 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 
 [Download daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
-![pt](https://user-images.githubusercontent.com/4169187/31498826-533d03de-af63-11e7-99ca-985a3b21b709.png)
+![pt](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng0.png)
       
 ## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database
 
@@ -21,6 +21,8 @@ This approach has a number of disadvantages, however:
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
 Connect to a SQL Server or SQLite database (SQL Compact coming soon).
+
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efreveng1.png)
 
 In order to use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac)
 
