@@ -39,10 +39,12 @@ In the second dialog, you can choose
 * the name of the DbContext class
 * the namespace to be used
 * optional subfolder path in the project (for example Model)
-* whether to generate both DbContext and entity (POCO) classes
-* to use DataAnnotations rather than the fluent API (as much as possible)
+* whether to generate both DbContext and entity (POCO) classes, or just one or the other
+* pluralize or singularize generated names (POCO class names singular and DbSet names plural)
 * use table and column names from the database
+* to use DataAnnotations rather than the fluent API (as much as possible)
 * optionally add the relevant EF Core packages to the project
+* replace Id in properties with ID (experimental feature, beware!)
 
 Click OK, and C# code with the desired options will be generated in the current project
 
@@ -87,3 +89,5 @@ You can add code like this to in a Unit Test or similar to create the diagram:
 ## View Database Schema as Graph
 
 Allows you to generate a DGML graph of your database schema, and display in the Visual Studio DGML viewer.
+
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng3.png)
