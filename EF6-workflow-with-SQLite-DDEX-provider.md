@@ -29,16 +29,17 @@ Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog
 
 If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder. The only SQLite related entry should look like this:
 
-`<system.data> `
-    `<DbProviderFactories> `
-        `<add name="SQLite Data Provider" `
-             `invariant="System.Data.SQLite.EF6" `
-             `description=".NET Framework Data Provider for SQLite" `
-             `type="System.Data.SQLite.EF6.SQLiteProviderFactory, System.Data.SQLite.EF6, Version=1.0.106.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139" `
-        `/> `
-    `</DbProviderFactories> `
-`</system.data>`
-
+````xml
+<system.data>
+    <DbProviderFactories> 
+        <add name="SQLite Data Provider" 
+             invariant="System.Data.SQLite.EF6" 
+             description=".NET Framework Data Provider for SQLite" 
+             type="System.Data.SQLite.EF6.SQLiteProviderFactory, System.Data.SQLite.EF6, Version=1.0.106.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139" 
+        />  
+    </DbProviderFactories> 
+</system.data>
+````
 
 ###  Install System.Data.Sqlite NuGet package
 
