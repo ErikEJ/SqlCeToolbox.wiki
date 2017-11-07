@@ -40,11 +40,12 @@ In the second dialog, you can choose
 * the namespace to be used
 * optional subfolder path in the project (for example Model)
 * whether to generate both DbContext and entity (POCO) classes, or just one or the other
-* pluralize or singularize generated names (POCO class names singular and DbSet names plural)
-* use table and column names from the database
-* to use DataAnnotations rather than the fluent API (as much as possible)
+* naming: pluralize or singularize generated names (POCO class names singular and DbSet names plural)
+* naming: use table and column names from the database
+* naming: replace Id in properties with ID 
+* to use DataAnnotation attributes rather than the fluent API (as much as possible)
+* Customize code using Handlebars templates
 * optionally add the relevant EF Core packages to the project
-* replace Id in properties with ID (experimental feature, beware!)
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
 
