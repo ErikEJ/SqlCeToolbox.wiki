@@ -46,6 +46,12 @@ In the second dialog, you can choose
 * optionally add the relevant EF Core packages to the project
 * replace Id in properties with ID (experimental feature, beware!)
 
+If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
+For example, there is a Properties.hbs template in CSharpEntityType/Partials that you can customize to use List<T> instead of ICollection<T>:
+`public List<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
+Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class.
+
+
 Click OK, and C# code with the desired options will be generated in the current project
 
 ## Add DbContext Model Graph
