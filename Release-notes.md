@@ -7,6 +7,7 @@
 **New features**
 
 **Improvements**
+* Allow code generation in SDK type projects
 
 **Bug fixes**
 * Improve SQLmetal.exe detection
