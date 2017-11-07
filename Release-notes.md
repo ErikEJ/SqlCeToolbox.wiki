@@ -6,7 +6,16 @@
 
 **New features**
 
-Support for the IntegratedShell VS edition, including [SSDT 15.3](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt) 
+**Improvements**
+
+**Bug fixes**
+* Improve SQLmetal.exe detection
+
+# Release 4.7.406 (October 31, 2017)
+
+**New features**
+
+* Support for the IntegratedShell VS edition, including [SSDT 15.3](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt) 
 
 **Improvements**
 
