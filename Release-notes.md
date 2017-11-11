@@ -7,6 +7,12 @@
 **New features**
 
 **Improvements**
+
+**Bug fixes**
+
+# Release 4.7.472 (November 11, 2017)
+
+**Improvements**
 * Allow code generation in SDK type projects
 
 **Bug fixes**
