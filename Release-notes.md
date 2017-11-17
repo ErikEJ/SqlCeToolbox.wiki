@@ -10,6 +10,8 @@
 
 **Bug fixes**
 
+* SQLite "Remove Connection" was broken
+
 # Release 4.7.472 (November 11, 2017)
 
 **Improvements**
