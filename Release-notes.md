@@ -11,6 +11,7 @@
 **Bug fixes**
 
 * SQLite "Remove Connection" was broken
+* SQLite tables created with "WITHOUT ROWID" could not be opened
 
 # Release 4.7.472 (November 11, 2017)
 
