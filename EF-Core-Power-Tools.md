@@ -60,11 +60,15 @@ Click OK, and C# code with the desired options will be generated in the current 
 
 Adds a DGML graph of the DbContext(s) in you project, that allows you to inspect the relationships and properties on your DbContext Model.
 
+![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng3.png)
+
 ## View DbContext Model DDL SQL
 
 Allows you to view the SQL CREATE script in order to create the current DbContext Model.
 
-You cannot use the two features above with .NET Standard 2.0 libraries, as this project type does not produce any build output.
+## Working with .NET Standard 2.0 libraries
+
+You cannot use the two features above with .NET Standard 2.0 libraries, as this project type does not produce any executable build output. 
 
 The following workarounds are available:
 - Target .NET Core 2.0 also:
@@ -98,4 +102,3 @@ You can add code like this to in a Unit Test or similar to create the diagram:
 
 Allows you to generate a DGML graph of your database schema, and display in the Visual Studio DGML viewer.
 
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng3.png)
