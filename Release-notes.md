@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Improved date format in query results
+
 **Bug fixes**
 
 * SQLite "Remove Connection" was broken
