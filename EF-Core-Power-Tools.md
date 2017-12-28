@@ -16,6 +16,8 @@ This approach has a number of disadvantages, however:
 - You must add design time components to your project, that you can easily end up deploying to production, thus increasing your app footprint (size) for no reason
 - It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity (POCO) or DbContext classes.
 
+In addition, the reverse engineering offered in EF Core Power Tools has a number of additional options, not available from the command line.
+
 ### Reverse Engineer - workflow
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
@@ -45,7 +47,10 @@ In the second dialog, you can choose
 * naming: replace Id in properties with ID 
 * to use DataAnnotation attributes rather than the fluent API (as much as possible)
 * Customize code using Handlebars templates
+* to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
+
+**Customize code using Handlebars**
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
 
@@ -54,7 +59,7 @@ For example, there is a Properties.hbs template in CSharpEntityType/Partials tha
 
 Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
 
-Click OK, and C# code with the desired options will be generated in the current project
+Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
 ## Add DbContext Model Graph
 
@@ -104,4 +109,5 @@ Allows you to generate a DGML graph of your database schema, and display in the 
 
 ## Known issues
 
-The option 'Use table and columns names directly from database' does not work with column names - EF Core issue [#9820](https://github.com/aspnet/EntityFrameworkCore/issues/9820) - will be fixed in version 2.1
+The option 'Use table and columns names directly from database' does not work with column names - EF Core issue [#9820](https://github.com/aspnet/EntityFrameworkCore/issues/9820) - will be fixed in EF Core version 2.1
+
