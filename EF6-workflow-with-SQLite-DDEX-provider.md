@@ -1,4 +1,4 @@
-The System.Data.SQLite provider does not support Visual Studio 2017. This post describes how to work with SQLite and Entity Framework 6 using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets.
+The System.Data.SQLite DDEX provider does not support Visual Studio 2017. This post describes how to work with SQLite and Entity Framework 6 in Visual Studio 2017, using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets.
 
 * Install Toolbox
 * Install SQLite in GAC
@@ -27,7 +27,7 @@ Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog
 
 ![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
 
-If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder. The only SQLite related entry should look like this:
+If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder. The only SQLite related entry should look like this, with this exact version number:
 
 ````xml
 <system.data>
@@ -48,11 +48,11 @@ Install in each project. Make sure to install the same version as the tools pack
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
-  <package id="EntityFramework" version="6.1.3" targetFramework="net461" />
-  <package id="System.Data.SQLite" version="1.0.105.2" targetFramework="net461" />
-  <package id="System.Data.SQLite.Core" version="1.0.105.2" targetFramework="net461" />
-  <package id="System.Data.SQLite.EF6" version="1.0.105.2" targetFramework="net461" />
-  <package id="System.Data.SQLite.Linq" version="1.0.105.2" targetFramework="net461" />
+  <package id="EntityFramework" version="6.2.0" targetFramework="net461" />
+  <package id="System.Data.SQLite" version="1.0.106.0" targetFramework="net461" />
+  <package id="System.Data.SQLite.Core" version="1.0.106.0" targetFramework="net461" />
+  <package id="System.Data.SQLite.EF6" version="1.0.106.0" targetFramework="net461" />
+  <package id="System.Data.SQLite.Linq" version="1.0.106.0" targetFramework="net461" />
 </packages>
 ```
 
