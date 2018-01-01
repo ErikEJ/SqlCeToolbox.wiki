@@ -35,7 +35,11 @@ If the EF6 provider is not in GAC, this may be due to an invalid entry in machin
         <add name="SQLite Data Provider" 
              invariant="System.Data.SQLite.EF6" 
              description=".NET Framework Data Provider for SQLite" 
-             type="System.Data.SQLite.EF6.SQLiteProviderFactory, System.Data.SQLite.EF6, Version=1.0.106.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139" 
+             type="System.Data.SQLite.EF6.SQLiteProviderFactory, 
+                    System.Data.SQLite.EF6, 
+                    Version=1.0.106.0, 
+                    Culture=neutral, 
+                    PublicKeyToken=db937bc2d44ff139" 
         />  
     </DbProviderFactories> 
 </system.data>
