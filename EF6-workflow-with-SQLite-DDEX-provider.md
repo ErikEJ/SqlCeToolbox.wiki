@@ -51,8 +51,11 @@ Install using Package Manager Consoler or NuGet Manager in each project.
 ```
 PM> Install-Package System.Data.SQLite
 ```
+Make sure to install the same version as the tools package above! 
 
-Make sure to install the same version as the tools package above! Build project. Packages.config should look like this after install:
+**Build project!** 
+
+Packages.config should look like this after install:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
