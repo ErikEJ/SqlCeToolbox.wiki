@@ -47,7 +47,12 @@ If the EF6 provider is not in GAC, this may be due to an invalid entry in machin
 
 ###  Install System.Data.Sqlite NuGet package
 
-Install in each project. Make sure to install the same version as the tools package above! Build project. Packages.config should look like this:
+Install using Package Manager Consoler or NuGet Manager in each project. 
+```
+PM> Install-Package System.Data.SQLite
+```
+
+Make sure to install the same version as the tools package above! Build project. Packages.config should look like this after install:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
