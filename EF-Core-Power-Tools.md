@@ -30,6 +30,10 @@ In order to use SQLite, install the SQLite ADO.NET provider as described [here](
 
 In order to use SQL Server Compact 4.0, install [the 4.0 SP1 runtime](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
+Or (**coming soon - avilable in latest daily build**) select a .dacpac file (from folders in Solution): 
+
+![](https://user-images.githubusercontent.com/4169187/35777915-74e666c6-09b6-11e8-8e2d-a7f0895861ab.png)
+
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng1.png)
 
 Then you can choose which tables to include in your model, and you can save or load the list of tables from a text file.
