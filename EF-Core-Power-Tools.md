@@ -22,17 +22,13 @@ In addition, the reverse engineering offered in EF Core Power Tools has a number
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
-Connect to a SQL Server, SQLite or SQL Server Compact database.
+Connect to a SQL Server, SQLite or SQL Server Compact database, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efreveng1.png)
 
 In order to use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac)
 
 In order to use SQL Server Compact 4.0, install [the 4.0 SP1 runtime](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
-
-Or (**coming soon - avilable in latest daily build**) select a .dacpac file (from folders in Solution): 
-
-![](https://user-images.githubusercontent.com/4169187/35777915-74e666c6-09b6-11e8-8e2d-a7f0895861ab.png)
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng1.png)
 
