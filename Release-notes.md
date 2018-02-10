@@ -8,12 +8,15 @@
 
 **Improvements**
 
+* Update to use latest System.Data.SQLite version (1.0.106)
 * Improved date format in query results
 
 **Bug fixes**
 
 * SQLite "Remove Connection" was broken
 * SQLite tables created with "WITHOUT ROWID" could not be opened
+* Fixed scripting of SQLite views with comments
+* Fixed scripting of SQLite computed view columns
 
 # Release 4.7.472 (November 11, 2017)
 
