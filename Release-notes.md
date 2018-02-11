@@ -8,7 +8,13 @@
 
 **Improvements**
 
-* Update to use latest System.Data.SQLite version (1.0.106)
+**Bug fixes**
+
+# Release 4.7.534 (February 11, 2018)
+
+**Improvements**
+
+* Update to use latest System.Data.SQLite version (1.0.107)
 * Improved date format in query results
 
 **Bug fixes**
