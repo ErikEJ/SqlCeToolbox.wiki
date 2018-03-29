@@ -41,4 +41,7 @@ The Toolbox is open source and welcomes any contribution. There are a number of 
 
 In order to build the source code, use Visual Studio 2017 - run as Administrator. You will also need the SQL Server Compact 3.5 SP2 and 4.0 runtimes installed. To debug, make VSToolbox the startup project, and ensure your build configuration is Debug, x86 (not AnyCPU). 
 
+To debug the SSMS extension: Same as above - make SSMSToolbox the startup project. In project properties, Debug, select "Start external program": **C:\Program Files (x86)\Microsoft SQL Server\140\Tools\Binn\ManagementStudio\Ssms.exe** In project properties, VSIX, make sure a three checkboxes are checked, and use this path for location: **C:\Program Files (x86)\Microsoft SQL Server\140\Tools\Binn\ManagementStudio\Extensions\SqlCeToolbox**
+
+
 
