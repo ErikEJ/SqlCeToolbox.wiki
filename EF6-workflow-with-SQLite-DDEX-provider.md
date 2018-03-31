@@ -57,7 +57,7 @@ Make sure to install the same version as the tools package above.
 
 Packages.config should look like this after install:
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
   <package id="EntityFramework" version="6.2.0" targetFramework="net461" />
@@ -70,7 +70,7 @@ Packages.config should look like this after install:
 
 App.config should look like this:
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <configSections>
