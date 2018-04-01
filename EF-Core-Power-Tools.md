@@ -40,17 +40,23 @@ Then you can choose which tables to include in your model, and you can save or l
 
 In the second dialog, you can choose 
 
+**DbContext class and namespace**
 * the name of the DbContext class
 * the namespace to be used
 * optional subfolder path in the project (for example Model)
+**What to generate**
 * whether to generate both DbContext and entity (POCO) classes, or just one or the other
-* naming: pluralize or singularize generated names (POCO class names singular and DbSet names plural)
-* naming: use table and column names from the database
-* naming: replace Id in properties with ID 
+**Naming of POCO classes/DbSet**
+* pluralize or singularize generated names (POCO class names singular and DbSet names plural)
+* use table and column names from the database
+* replace Id in properties with ID
+**Other options** 
 * to use DataAnnotation attributes rather than the fluent API (as much as possible)
 * Customize code using Handlebars templates
 * to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
+
+Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
 **Customize code using Handlebars**
 
@@ -60,8 +66,6 @@ For example, there is a Properties.hbs template in CSharpEntityType/Partials tha
 `public List<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
 
 Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
-
-Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
 ## Add DbContext Model Graph
 
