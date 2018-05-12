@@ -44,7 +44,7 @@ If the EF6 provider is not in GAC, this may be due to an invalid entry in machin
     </DbProviderFactories> 
 </system.data>
 ````
-If you are using Visual Studio 15.7, that includes the updated EF 6.2 Tools, [generating an EDMX is broken](https://github.com/ErikEJ/SqlCeToolbox/issues/710). You can add the following entry (as the last netry in the list) to the DbProviderfactories section in your machine.config as a **workaround** until this issue has been fixed:
+If you are using Visual Studio 15.7, that includes the updated EF 6.2 Tools, [generating an EDMX is broken](https://github.com/ErikEJ/SqlCeToolbox/issues/710). You can add the following entry (as the last netry in the list) to the DbProviderfactories section in your machine.config as a **workaround** until this issue has been fixed (remember to restart Visual Studio after making the change):
 
 ````xml
       <add name="SQLite Data Provider" 
