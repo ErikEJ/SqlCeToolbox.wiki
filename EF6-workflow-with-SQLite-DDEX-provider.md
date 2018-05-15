@@ -53,6 +53,12 @@ If you are using Visual Studio 15.7, that includes the updated EF 6.2 Tools, [ge
            type="System.Data.SQLite.SQLiteFactory, System.Data.SQLite" />
 ````
 
+Some users report that adding this to app.config solves some runtime issues (related the the VS 15.7 issues mentioned above)
+
+```
+<provider invariantName="System.Data.SQLite" type="System.Data.SQLite.EF6.SQLiteProviderServices, System.Data.SQLite.EF6" />
+```
+
 ###  Install System.Data.Sqlite NuGet package
 
 Install using Package Manager Console or NuGet Manager in each project. 
