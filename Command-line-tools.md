@@ -78,7 +78,7 @@ ExportSQLCE.exe [SQL CE Connection String] [output file location] [sqlite]
 - this will generate a .cs or .vb file with a Windows Phone specific Linq to SQL DataContext and related classes. Requires the Windows SDK version 7 to be installed.
 
 **sqlite**
-- this will generate a .sql script in SQLite3 dump file format, for more information see my blog post (https://erikej.blogspot.com/2012/08/exporting-sql-server-compact-to-sqlite.html)[here]
+- this will generate a .sql script in SQLite3 dump file format, for more information see my blog post (here)[https://erikej.blogspot.com/2012/08/exporting-sql-server-compact-to-sqlite.html]
 
 **preservedateanddatetime2**
 - if this switch is not set (the default), Server columns of type "date" and "datetime2" are converted to datetime columns (which could cause data loss). If the switch is set, the columns are converted to nvarchar(10) and nvarchar(27), preventing any data loss.
