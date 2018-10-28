@@ -113,3 +113,5 @@ Use "SQLite Provider (Simple for EF6 by ErikEJ)" when creating a connection to y
 
 ![sqliteddex3](https://cloud.githubusercontent.com/assets/4169187/26527631/f2e04384-4397-11e7-8bef-d69743a4c222.png)
 
+A reader of this wiki post has provided some additional [tips here](https://stackoverflow.com/questions/53013061/how-to-get-sqlite-up-and-running-in-visual-studio?answertab=active#tab-top)
+
