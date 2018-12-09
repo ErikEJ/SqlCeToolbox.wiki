@@ -109,7 +109,7 @@ App.config should look like this:
 
 Add, New Item, Data, ADO.NET Entity Data Model. Choose "EF Designer from Database" or "Code First from Database"
 
-Use "SQLite Provider (Simple for EF6 by ErikEJ)" when creating a connection to your SQLite database file.
+Use "SQLite Provider (Simple for EF6 by ErikEJ)" when creating a connection to your SQLite database file. Enter the full path to your database file in Data Source.
 
 ![sqliteddex3](https://cloud.githubusercontent.com/assets/4169187/26527631/f2e04384-4397-11e7-8bef-d69743a4c222.png)
 
