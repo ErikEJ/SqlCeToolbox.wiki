@@ -10,6 +10,24 @@
 
 **Bug fixes**
 
+# Release 4.7.632 (January 13, 2019)
+
+**New features**
+
+* EF Core Power Tools created, and EF Core reverse engineering removed. 
+* Addition of include option to SQL Server export
+* Addition of where filter to ExportSqlCe
+* Support for VS 2019
+
+**Improvements**
+
+* SQLite scripting: Improve handling of views
+* SQLite scripting: Improved export from SQL Server to SQLite
+
+**Bug fixes**
+
+* SQLite scripting: Various bug fixes
+
 # Release 4.7.534 (February 11, 2018)
 
 **Improvements**
