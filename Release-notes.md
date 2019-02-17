@@ -10,6 +10,8 @@
 
 * Avoid SQL Server timeout when getting the column list from a database with many columns and running a newer version of SQL Server.
 
+* Remove artificial limit on number of files processed during Migrate (max number of files is now 9999) 
+
 **Bug fixes**
 
 # Release 4.7.634 (February 10, 2019)
