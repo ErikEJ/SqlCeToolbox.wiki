@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Avoid SQL Server timeout when getting the column list from a database with many columns and running a post 2014 version of SQL Server.
+* Avoid SQL Server timeout when getting the column list from a database with many columns and running a newer version of SQL Server.
 
 **Bug fixes**
 
