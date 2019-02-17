@@ -28,8 +28,7 @@
 
 **Bug fixes**
 
-*Fix NRE on Export (Migrate)
-
+* Fix NRE on Export (Migrate)
 * SQLite scripting: Various bug fixes
 
 # Release 4.7.534 (February 11, 2018)
