@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Avoid SQL Server timeout when getting the column list from a database with many columns and running a post 2014 version of SQL Server.
+
 **Bug fixes**
 
 # Release 4.7.632 (January 13, 2019)
