@@ -12,7 +12,7 @@
 
 **Bug fixes**
 
-# Release 4.7.632 (January 13, 2019)
+# Release 4.7.634 (February 10, 2019)
 
 **New features**
 
@@ -27,6 +27,8 @@
 * SQLite scripting: Improved export from SQL Server to SQLite
 
 **Bug fixes**
+
+*Fix NRE on Export (Migrate)
 
 * SQLite scripting: Various bug fixes
 
