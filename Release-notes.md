@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Improve scripting of DEFAULT values (enclose in () )
+
 * Avoid SQL Server timeout when getting the column list from a database with many columns and running a newer version of SQL Server.
 
 * Remove artificial limit on number of files processed during Migrate (max number of files is now 9999) 
