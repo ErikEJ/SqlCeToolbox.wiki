@@ -16,6 +16,8 @@
 
 **Bug fixes**
 
+* Add DGML escaping 
+
 # Release 4.7.634 (February 10, 2019)
 
 **New features**
