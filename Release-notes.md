@@ -8,6 +8,14 @@
 
 **Improvements**
 
+**Bug fixes**
+
+* Add DGML escaping 
+
+# Release 4.7.xxx (May xx, 2019) 
+
+**Improvements**
+
 * Improve scripting of DEFAULT values (enclose in () )
 
 * Avoid SQL Server timeout when getting the column list from a database with many columns and running a newer version of SQL Server.
