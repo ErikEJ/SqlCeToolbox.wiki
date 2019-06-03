@@ -10,7 +10,7 @@
 
 **Bug fixes**
 
-# Release 4.7.xxx (May xx, 2019) 
+# Release 4.7.644 (May 21, 2019) 
 
 **Improvements**
 
