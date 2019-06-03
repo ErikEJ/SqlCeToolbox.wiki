@@ -14,6 +14,8 @@
 
 **Improvements**
 
+* Update to System.Data.SQLite 1.0.110
+
 * Improve scripting of DEFAULT values (enclose in () )
 
 * Avoid SQL Server timeout when getting the column list from a database with many columns and running a newer version of SQL Server.
