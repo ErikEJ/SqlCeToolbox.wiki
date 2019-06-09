@@ -11,7 +11,7 @@ Once per Visual Studio edition (daily build at https://github.com/ErikEJ/SqlCeTo
  
 ### Install SQLite in GAC
 
-Once per machine. Download sqlite-netFx46-setup-bundle-x86-2015-1.0.108.0.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
+Once per machine. Download sqlite-netFx46-setup-bundle-x86-2015-1.0.110.0.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
  
 Select "Full Installation"
 
@@ -37,7 +37,7 @@ If the EF6 provider is not in GAC, this may be due to an invalid entry in machin
              description=".NET Framework Data Provider for SQLite" 
              type="System.Data.SQLite.EF6.SQLiteProviderFactory, 
                     System.Data.SQLite.EF6, 
-                    Version=1.0.108.0, 
+                    Version=1.0.110.0, 
                     Culture=neutral, 
                     PublicKeyToken=db937bc2d44ff139" 
         />  
