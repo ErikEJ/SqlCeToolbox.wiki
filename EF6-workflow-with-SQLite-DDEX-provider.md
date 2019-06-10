@@ -1,4 +1,4 @@
-The System.Data.SQLite DDEX provider does not support Visual Studio 2017. This post describes how to work with SQLite and Entity Framework 6 in Visual Studio 2017, using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets. This requires Visual Studio 2017 15.8 (or 15.6 and earlier)
+The System.Data.SQLite DDEX provider does not support Visual Studio 2017. This post describes how to work with SQLite and Entity Framework 6 in Visual Studio 2017, using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets. This requires Visual Studio 2017 15.8 or later.
 
 * Install Toolbox
 * Install SQLite in GAC
@@ -44,16 +44,7 @@ If the EF6 provider is not in GAC, this may be due to an invalid entry in machin
     </DbProviderFactories> 
 </system.data>
 ````
-If you are using Visual Studio 15.7, that includes the updated EF 6.2 Tools, [generating an EDMX is broken](https://github.com/ErikEJ/SqlCeToolbox/issues/710). You can add the following entry (as the last entry in the list) to the DbProviderfactories section in your machine.config as a **workaround** until this issue has been fixed (remember to restart Visual Studio after making the change):
-
-````xml
-      <add name="SQLite Data Provider" 
-           invariant="System.Data.SQLite" 
-           description=".NET Framework Data Provider for SQLite" 
-           type="System.Data.SQLite.SQLiteFactory, System.Data.SQLite" />
-````
-
-Some users report that adding this to app.config solves some runtime issues (related the the VS 15.7 issues mentioned above)
+Some users report that adding this to app.config solves some runtime issues.
 
 ```
 <provider invariantName="System.Data.SQLite" type="System.Data.SQLite.EF6.SQLiteProviderServices, System.Data.SQLite.EF6" />
