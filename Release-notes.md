@@ -5,6 +5,8 @@
 [SQL Server Management Studio 17.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix)
 
 **New features**
+- Allow scripting to editor window when scripting a full SQL Server/SQLCE/SQlite database
+- Add API to script views
 
 **Improvements**
 
