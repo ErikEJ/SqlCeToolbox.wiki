@@ -11,6 +11,7 @@
 **Improvements**
 
 **Bug fixes**
+- Crash in VS 2019 if no relevant workloads were installed
 
 # Release 4.7.644 (May 21, 2019) 
 
