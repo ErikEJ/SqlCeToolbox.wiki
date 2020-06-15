@@ -22,7 +22,7 @@ If you would like more information about using the Toolbox, you can [watch a 32 
 
 I have three wiki posts on Entity Framework code generation with help from the Toolbox:
 - [EF6 workflow with SQLite DDEX provider](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider)
-- [Entity Framework Core Database First (Reverse Engineering) with EF Core Power Tools](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF-Core-Power-Tools)
+- [Entity Framework Core Database First (Reverse Engineering) with EF Core Power Tools](https://github.com/ErikEJ/EFCorePowerTools/wiki)
 - [EntityFramework Reverse POCO Code First Generator](https://github.com/ErikEJ/SqlCeToolbox/wiki/EntityFramework-Reverse-POCO-Code-First-Generator)
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSToolbox2_1.png)
