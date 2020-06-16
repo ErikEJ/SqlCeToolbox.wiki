@@ -4,6 +4,16 @@
 
 [SQL Server Management Studio 18.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix) - see readme for install instructions!
 
+# Release vNext
+
+**New features**
+- Update to System.Data.SQLite 1.0.113
+- Reformat SQL used in "Edit top xxx rows" window
+
+**Bug fixes**
+- Fix sizing of SQL pane in "Edit top xxx rows" window
+- Fix for #842
+
 # Release 4.7.670 (March 21, 2020)
 
 **New features**
