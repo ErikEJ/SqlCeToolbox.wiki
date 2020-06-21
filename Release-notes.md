@@ -12,6 +12,7 @@
 
 **Bug fixes**
 - Fix sizing of SQL pane in "Edit top xxx rows" window
+- Fix issues with dynamic SQL in "Edit top xxx rows" window
 - Fix for #842
 
 # Release 4.7.670 (March 21, 2020)
