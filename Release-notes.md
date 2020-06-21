@@ -13,7 +13,7 @@
 **Bug fixes**
 - Fix sizing of SQL pane in "Edit top xxx rows" window
 - Fix issues with dynamic SQL in "Edit top xxx rows" window
-- Fix for #842
+- Fix for #842 (COMException if WiX project is included in solution)
 
 # Release 4.7.670 (March 21, 2020)
 
