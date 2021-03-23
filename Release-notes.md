@@ -14,6 +14,7 @@
 - Fix sizing of SQL pane in "Edit top xxx rows" window
 - Fix issues with dynamic SQL in "Edit top xxx rows" window
 - Fix for #842 (COMException if WiX project is included in solution)
+- Fix invalid query duration in standalone .exe
 
 # Release 4.7.670 (March 21, 2020)
 
