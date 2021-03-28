@@ -1,10 +1,10 @@
-# Release vNext
+# Daily builds
 
-[Visual Studio 2012 and later (daily build)](http://vsixgallery.com/extensions/41521019-e4c7-480c-8ea8-fc4a2c6f50aa/extension.vsix)  
+[Visual Studio 2012 and later (daily build)](https://www.vsixgallery.com/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa)  
 
-[SQL Server Management Studio 18.x (daily build)](http://vsixgallery.com/extensions/d6c77c32-fe4b-4f6d-ad5d-f7b755212760/extension.vsix) - see readme for install instructions!
+[SQL Server Management Studio 18.x (daily build)](https://www.vsixgallery.com/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760) - see readme for install instructions!
 
-# Release vNext
+# Release 4.7.691 (March 28, 2021)
 
 **New features**
 - Update to System.Data.SQLite 1.0.113
