@@ -7,7 +7,8 @@
 # Release vNext
 
 **New features**
-- Downgrade to [System.Data.SQLite 1.0.112](https://github.com/ErikEJ/SqlCeToolbox/issues/892)
+- Support for VS 2022 
+- Downgrade to [System.Data.SQLite 1.0.112](https://github.com/ErikEJ/SqlCeToolbox/issues/892) (download via Releases)
 
 # Release 4.7.691 (March 28, 2021)
 
