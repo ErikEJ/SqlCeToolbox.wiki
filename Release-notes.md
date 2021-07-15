@@ -3,8 +3,16 @@
 [Visual Studio 2015 and later (daily build)](https://www.vsixgallery.com/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa)  
 
 [SQL Server Management Studio 18.x (daily build)](https://www.vsixgallery.com/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760) - see readme for install instructions!
-
 # Release vNext
+
+**New features**
+
+**Improvements**
+- Made package async
+
+**Bug fixes**
+
+# Release 4.8.728 (July 13, 2021)
 
 **New features**
 - Support for VS 2022 (and also VS 2017 and 2019)
