@@ -12,10 +12,9 @@
 
 **Bug fixes**
 
-# Release 4.8.728 (July 13, 2021)
+# Release 4.8.723 (September 3, 2021)
 
 **New features**
-- Support for VS 2022 (and also VS 2017 and 2019)
 - Removed support for VS 2010, 2012, 2013, 2015
 - Update to System.Data.SQLite 1.0.114
 - Downgrade to [System.Data.SQLite 1.0.112](https://github.com/ErikEJ/SqlCeToolbox/issues/892) - download from [Releases](https://github.com/ErikEJ/SqlCeToolbox/releases/tag/vs2012)
