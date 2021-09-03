@@ -8,13 +8,13 @@
 **New features**
 
 **Improvements**
-- Made package async
 
 **Bug fixes**
 
 # Release 4.8.723 (September 3, 2021)
 
 **New features**
+- Made package async
 - Removed support for VS 2010, 2012, 2013, 2015
 - Update to System.Data.SQLite 1.0.114
 - Downgrade to [System.Data.SQLite 1.0.112](https://github.com/ErikEJ/SqlCeToolbox/issues/892) - download from [Releases](https://github.com/ErikEJ/SqlCeToolbox/releases/tag/vs2012)
