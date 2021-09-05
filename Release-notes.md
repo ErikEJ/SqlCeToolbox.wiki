@@ -11,6 +11,11 @@
 
 **Bug fixes**
 
+# Release 4.8.735 (September 5, 2021)
+
+**New features**
+- Added support for VS 2022
+
 # Release 4.8.723 (September 3, 2021)
 
 **New features**
