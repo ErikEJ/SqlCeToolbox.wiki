@@ -11,7 +11,7 @@ Once per Visual Studio edition (daily build at https://github.com/ErikEJ/SqlCeTo
  
 ### Install SQLite in GAC
 
-Once per machine. Download the latest sqlite-netFx46-setup-bundle-x86-2015-1.0.xxx.0.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki)
+Once per machine. Download the latest sqlite-netFx46-setup-bundle-x86-2015-1.0.xxx.0.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads-unsup.wiki)
  
 Select "Full Installation"
 
