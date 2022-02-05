@@ -1,4 +1,6 @@
-The System.Data.SQLite DDEX provider does not support Visual Studio 2017 and 2019. This post describes how to work with SQLite and Entity Framework 6 in Visual Studio 2017/2019, using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets. This requires Visual Studio 2017 15.8 or later.
+The System.Data.SQLite DDEX provider does not support Visual Studio 2017 and 2019. This post describes how to work with SQLite and Entity Framework 6 in Visual Studio 2017/2019/2022, using the "SQLite Toolbox" DDEX provider for EF6. Notice that this provider **only** supports the EF 6 Tools, and not other Data Source scenarios, for example Typed DataSets. This requires Visual Studio 2017 15.8 or later. 
+
+*Notice special instructions for VS 2022, since it is a 64 bit application*
 
 * Install Toolbox
 * Install SQLite in GAC
@@ -12,6 +14,8 @@ Once per Visual Studio edition (daily build at https://github.com/ErikEJ/SqlCeTo
 ### Install SQLite in GAC
 
 Once per machine. Download the latest sqlite-netFx46-setup-bundle-x86-2015-1.0.xxx.0.exe (from https://system.data.sqlite.org/index.html/doc/trunk/www/downloads-unsup.wiki)
+
+*VS 2022* File name is: sqlite-netFx46-setup-bundle-x64-2015-1.0.xxx.0.exe
  
 Select "Full Installation"
 
@@ -27,7 +31,11 @@ Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog
 
 ![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
 
-If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder. The only SQLite related entry should look like this, with this exact version number:
+If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder. 
+
+*VS 2022* Folder name is: C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\Config
+
+The only SQLite related entry should look like this, with this exact version number:
 
 ````xml
 <system.data>
