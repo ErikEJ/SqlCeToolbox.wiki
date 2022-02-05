@@ -45,7 +45,7 @@ The only SQLite related entry should look like this, with this exact version num
              description=".NET Framework Data Provider for SQLite" 
              type="System.Data.SQLite.EF6.SQLiteProviderFactory, 
                     System.Data.SQLite.EF6, 
-                    Version=1.0.113.0, 
+                    Version=1.0.115.0, 
                     Culture=neutral, 
                     PublicKeyToken=db937bc2d44ff139" 
         />  
