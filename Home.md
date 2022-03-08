@@ -28,7 +28,7 @@ I have two wiki posts on Entity Framework code generation with help from the Too
 [Demo video on Channel 9 (version 4.0)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/SQL-Server-Compact-and-SQLite-Toolbox)
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/vstoolboxvidsmall.png)
-[Demo video on Channel 9 (version 2.6)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-Toolbox-SQL-Server-Compact-Toolbox)
+[Demo video on Channel 9 (version 2.6)](https://ak.channel9.msdn.com/ch9/ccb1/bdf7a212-c2b2-4b63-8681-f88c8eaaccb1/VSToolbox31_high.mp4)
 
 # How do I contribute
 
