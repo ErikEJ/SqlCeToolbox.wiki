@@ -25,7 +25,7 @@ I have two wiki posts on Entity Framework code generation with help from the Too
 - [Entity Framework Core Database First (Reverse Engineering) with EF Core Power Tools](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSToolbox2_1.png)
-[Demo video on Channel 9 (version 4.0)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/SQL-Server-Compact-and-SQLite-Toolbox)
+[Demo video on Channel 9 (version 4.0)](https://video.ch9.ms/ch9/dc96/d61dd95a-27e7-4c88-acbe-b931fac6dc96/VSToolboxSqlLiteToolbox_high.mp4)
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/vstoolboxvidsmall.png)
 [Demo video on Channel 9 (version 2.6)](https://ak.channel9.msdn.com/ch9/ccb1/bdf7a212-c2b2-4b63-8681-f88c8eaaccb1/VSToolbox31_high.mp4)
