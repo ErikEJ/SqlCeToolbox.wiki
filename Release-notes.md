@@ -9,6 +9,9 @@
 
 **Improvements**
 
+* Update AppInsights depedency #930
+* Fix broken Add Reference support #909
+
 **Bug fixes**
 
 # Release 4.8.735 (September 5, 2021)
