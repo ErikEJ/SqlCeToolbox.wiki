@@ -9,7 +9,7 @@
 
 **Improvements**
 
-* Update AppInsights depedency #930
+* Update AppInsights dependency #930
 * Fix broken Add Reference support #909
 
 **Bug fixes**
