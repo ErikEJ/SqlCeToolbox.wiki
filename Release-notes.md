@@ -7,8 +7,6 @@
 
 **New features**
 
-* Update to System.Data.SQLite 1.0.116
-
 **Improvements**
 
 * Update AppInsights depedency #930
