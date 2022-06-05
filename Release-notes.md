@@ -16,6 +16,8 @@
 
 **Bug fixes**
 
+* Fix some loading issues in 17.3 preview
+
 # Release 4.8.735 (September 5, 2021)
 
 **New features**
