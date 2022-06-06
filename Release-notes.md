@@ -3,9 +3,16 @@
 [Visual Studio 2017 and later (daily build)](https://www.vsixgallery.com/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa)  
 
 [SQL Server Management Studio 18.x (daily build)](https://www.vsixgallery.com/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760) - see readme for install instructions!
+
 # Release vNext
 
 **New features**
+
+**Improvements**
+
+**Bug fixes**
+
+# Release 4.8.755 (June 6, 2022)
 
 **Improvements**
 
@@ -14,7 +21,7 @@
 
 **Bug fixes**
 
-* Fix some loading issues in 17.3 preview
+* Fix loading crash in 17.2 and later #935
 
 # Release 4.8.735 (September 5, 2021)
 
