@@ -12,11 +12,12 @@
 
 **Bug fixes**
 
-# Release 4.8.755 (June 6, 2022)
+# Release 4.8.758 (June 13, 2022)
 
 **Improvements**
 
 * Update AppInsights dependency #930
+* Fix Telemetry crash 
 * Fix broken Add Reference support #909
 
 **Bug fixes**
