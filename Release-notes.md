@@ -12,6 +12,8 @@
 
 **Bug fixes**
 
+* Add LINQ to SQL DataContext to Current Project was broken
+
 # Release 4.8.758 (June 13, 2022)
 
 **Improvements**
