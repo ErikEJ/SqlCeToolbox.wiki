@@ -13,6 +13,7 @@
 **Bug fixes**
 
 * Add LINQ to SQL DataContext to Current Project was broken #942
+* Server Explorer connections not displayed
 
 # Release 4.8.758 (June 13, 2022)
 
