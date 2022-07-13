@@ -10,6 +10,10 @@
 
 # Release 4.8.761 (June 20, 2022)
 
+**New features**
+
+* Updated SQLite to 1.0.116 with support for STRICT tables (does not work in VS 17.2.5, you must update to 17.2.6 or later) #921
+
 **Bug fixes**
 
 * Add LINQ to SQL DataContext to Current Project was broken #942
