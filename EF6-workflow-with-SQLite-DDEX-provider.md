@@ -31,7 +31,9 @@ Verify that the EF6 provider is installed in GAC from the Toolbox "About" dialog
 
 ![sqliteddex](https://user-images.githubusercontent.com/4169187/27509099-19692314-58f5-11e7-8337-20fd50038bc9.png)
 
-If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder. 
+If the EF6 provider is not in GAC, this may be due to an invalid entry in machine.config, located in the C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\Config folder.
+
+***VS 2022*** Copy the entry to the 64 bit machince.config located in C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\Config
 
 The only SQLite related entry should look like this, with this exact version number:
 
@@ -43,15 +45,13 @@ The only SQLite related entry should look like this, with this exact version num
              description=".NET Framework Data Provider for SQLite" 
              type="System.Data.SQLite.EF6.SQLiteProviderFactory, 
                     System.Data.SQLite.EF6, 
-                    Version=1.0.115.5, 
+                    Version=1.0.116.0, 
                     Culture=neutral, 
                     PublicKeyToken=db937bc2d44ff139" 
         />  
     </DbProviderFactories> 
 </system.data>
 ````
-***VS 2022*** Copy the entry to the 64 bit machince.config located in C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\Config
-
 Some users report that adding this to app.config solves some runtime issues.
 
 ```
@@ -74,10 +74,10 @@ Packages.config should look like this after install:
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
   <package id="EntityFramework" version="6.2.0" targetFramework="net461" />
-  <package id="System.Data.SQLite" version="1.0.113.0" targetFramework="net461" />
-  <package id="System.Data.SQLite.Core" version="1.0.113.0" targetFramework="net461" />
-  <package id="System.Data.SQLite.EF6" version="1.0.113.0" targetFramework="net461" />
-  <package id="System.Data.SQLite.Linq" version="1.0.113.0" targetFramework="net461" />
+  <package id="System.Data.SQLite" version="1.0.116.0" targetFramework="net461" />
+  <package id="System.Data.SQLite.Core" version="1.0.116.0" targetFramework="net461" />
+  <package id="System.Data.SQLite.EF6" version="1.0.116.0" targetFramework="net461" />
+  <package id="System.Data.SQLite.Linq" version="1.0.116.0" targetFramework="net461" />
 </packages>
 ```
 
