@@ -6,9 +6,12 @@
 
 # Release vNext
 
+**New features**
+- Update to System.Data.SQLite 1.0.117
+
 **Bug fixes**
 
-* SQLite autoinc was not detected correctly #832
+- SQLite autoinc was not detected correctly #832
 
 # Release 4.8.761 (June 20, 2022)
 
