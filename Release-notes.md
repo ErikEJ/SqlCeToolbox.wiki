@@ -6,7 +6,9 @@
 
 # Release vNext
 
-**TBD**
+**Bug fixes**
+
+* SQLite autoinc was not detected correctly #832
 
 # Release 4.8.761 (June 20, 2022)
 
