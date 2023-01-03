@@ -12,6 +12,7 @@
 **Bug fixes**
 
 - SQLite autoinc was not detected correctly #832
+- Messageboxes had Yes/No for no good reason
 
 # Release 4.8.761 (June 20, 2022)
 
