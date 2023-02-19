@@ -35,7 +35,7 @@ If the EF6 provider is not in GAC, this may be due to an invalid entry in machin
 
 ***VS 2022*** Copy the entry to the 64 bit machince.config located in C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\Config
 
-The only SQLite related entry should look like this, with a version number matching the download version number (in this example .117):
+The only SQLite related entry should look like this, with a version number **matching the download version number** (in this example .117):
 
 ````xml
 <system.data>
