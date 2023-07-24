@@ -10,7 +10,7 @@
 - Update to System.Data.SQLite 1.0.117
 
 **Bug fixes**
-
+- Add transparency to MarketPlace icon
 - SQLite autoinc was not detected correctly #832
 - Messageboxes had Yes/No for no good reason
 
