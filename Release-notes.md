@@ -6,7 +6,8 @@
 
 # Release vNext
 
-* TBD
+**New features**
+- Update to System.Data.SQLite 1.0.118
 
 # Release 4.8.776 (July 23, 2023)
 
