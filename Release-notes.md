@@ -9,6 +9,9 @@
 **New features**
 - Update to System.Data.SQLite 1.0.118
 
+**Improvements**
+- Better Sqlite foreign key triggers
+
 # Release 4.8.776 (July 23, 2023)
 
 **New features**
