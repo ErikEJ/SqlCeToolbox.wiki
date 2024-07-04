@@ -18,7 +18,7 @@ Click the **Add** button and fill in the name and URL fields.
 
 **Name:** Give it a name you like
 
-**URL:** http://vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
+**URL:** https://www.vsixgallery.com/feed/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa
 
 And finally click the **Apply** button.
 
