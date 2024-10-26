@@ -8,12 +8,15 @@
 
 **New features**
 
+- Support for Visual Studio 2017 and 2019 removed **BREAKING CHANGE**
 - Support for Microsoft.Data.SqlClient #980
 - Update to System.Data.SQLite 1.0.118
 
 **Improvements**
 
 - Better Sqlite foreign key triggers
+- Added icon to Toolbox window
+
 
 # Release 4.8.776 (July 23, 2023)
 
