@@ -11,6 +11,7 @@
 - Support for Visual Studio 2017 and 2019 removed **BREAKING CHANGE**
 - Support for Microsoft.Data.SqlClient #980
 - Update to System.Data.SQLite 1.0.118
+- Support for opening SQLite database with fts5 support #983
 
 **Improvements**
 
