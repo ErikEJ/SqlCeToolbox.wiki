@@ -17,6 +17,9 @@
 - Better Sqlite foreign key triggers
 - Added icon to Toolbox window
 
+**Bug fixes**
+
+- Scripted SQLite index was wrongly named #994
 
 # Release 4.8.776 (July 23, 2023)
 
