@@ -21,7 +21,7 @@
 **Bug fixes**
 
 - Scripted SQLite index was wrongly named #994
-_ SSMS extension was broken due to MDS usage in SSMS 20
+- SSMS extension was broken due to MDS usage in SSMS 20 #1005
 
 # Release 4.8.776 (July 23, 2023)
 
