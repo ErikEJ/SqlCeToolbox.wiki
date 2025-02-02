@@ -20,17 +20,11 @@ To use the "View Data as Report" feature, you need to install the [Microsoft Rep
 
 # How do I use the SQL Server Compact & SQLite Toolbox
 
-If you would like more information about using the Toolbox, you can [watch a 32 minute demo video (version 4, mainly SQLite)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/SQL-Server-Compact-and-SQLite-Toolbox) or [watch a 25 minute demo video (version 2.6 (SQL Compact)](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-Toolbox-SQL-Server-Compact-Toolbox) on Channel 9, or you can download an overview e-book [Building Standalone Data-Driven Applications using SQL Server Compact 4.0](http://www.c-sharpcorner.com/ebooks/free/54/building-standalone-data-driven-applications-using-sql-serve.aspx). I also have a number of [feature blog posts](http://erikej.blogspot.dk/2010/07/content-overview.html) available.
+If you would like more information about using the Toolbox, you can download an overview e-book [Building Standalone Data-Driven Applications using SQL Server Compact 4.0](http://www.c-sharpcorner.com/ebooks/free/54/building-standalone-data-driven-applications-using-sql-serve.aspx). I also have a number of [feature blog posts](http://erikej.blogspot.dk/2010/07/content-overview.html) available.
 
 I have two wiki posts on Entity Framework code generation with help from the Toolbox:
 - [EF6 workflow with SQLite DDEX provider](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider)
 - [Entity Framework Core Database First (Reverse Engineering) with EF Core Power Tools](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
-
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/VSToolbox2_1.png)
-[Demo video on Channel 9 (version 4.0)](https://video.ch9.ms/ch9/dc96/d61dd95a-27e7-4c88-acbe-b931fac6dc96/VSToolboxSqlLiteToolbox_high.mp4)
-
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/vstoolboxvidsmall.png)
-[Demo video on Channel 9 (version 2.6)](https://ak.channel9.msdn.com/ch9/ccb1/bdf7a212-c2b2-4b63-8681-f88c8eaaccb1/VSToolbox31_high.mp4)
 
 # How do I contribute
 
