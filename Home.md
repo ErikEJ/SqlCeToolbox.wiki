@@ -4,6 +4,8 @@ To start using it in Visual Studio, launch the Toolbox from the button in Server
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolbox4.png)
 
+[Intro video](https://www.youtube.com/watch?v=sPOpaxd5-Pk)
+
 If you like this free tool, I would be very grateful for a [review](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1/view/Reviews)
 
 You can always get in touch with me on [Twitter - @ErikEJ](http://twitter.com/ErikEJ)
