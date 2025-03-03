@@ -4,8 +4,6 @@ To start using it in Visual Studio, launch the Toolbox from the button in Server
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolbox4.png)
 
-[Intro video](https://www.youtube.com/watch?v=sPOpaxd5-Pk)
-
 If you like this free tool, I would be very grateful for a [review](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1/view/Reviews)
 
 You can always get in touch with me on [Twitter - @ErikEJ](http://twitter.com/ErikEJ)
@@ -21,6 +19,8 @@ The Toolbox requires one (or both) of these SQL Server Compact runtime MSIs to b
 To use the "View Data as Report" feature, you need to install the [Microsoft Report Viewer](https://github.com/ErikEJ/SqlCeToolbox/raw/master/tools/ReportViewer.exe)
 
 # How do I use the SQL Server Compact & SQLite Toolbox
+
+[Intro video](https://www.youtube.com/watch?v=sPOpaxd5-Pk)
 
 If you would like more information about using the Toolbox, you can download an overview e-book [Building Standalone Data-Driven Applications using SQL Server Compact 4.0](http://www.c-sharpcorner.com/ebooks/free/54/building-standalone-data-driven-applications-using-sql-serve.aspx). I also have a number of [feature blog posts](http://erikej.blogspot.dk/2010/07/content-overview.html) available.
 
