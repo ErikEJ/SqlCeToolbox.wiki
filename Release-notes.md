@@ -12,6 +12,7 @@
 - Support for Visual Studio 2017 and 2019 removed **BREAKING CHANGE**
 - Support for Microsoft.Data.SqlClient #980
 - Support for opening SQLite database with fts5 support #983
+- Simple .vsix based installer for SSMS 21
 
 **Improvements**
 
