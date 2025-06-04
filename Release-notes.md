@@ -19,6 +19,7 @@
 - Better Sqlite foreign key triggers
 - Added icon to Toolbox window
 - Build move to GitHub actions, and code signing of all binaries added #1018
+- SSMS 21 dark mode minor improvements #1034
 
 **Bug fixes**
 
