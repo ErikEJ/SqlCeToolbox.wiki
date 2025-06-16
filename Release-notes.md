@@ -6,10 +6,14 @@
 
 # Release vNext
 
+* TBD
+
+# Release 4.9.35 (June 16, 2025)
+
 **New features**
 
 - Update to System.Data.SQLite 1.0.119 #1000
-- Support for Visual Studio 2017 and 2019 removed **BREAKING CHANGE**
+- Support for Visual Studio 2017 and 2019 removed **BREAKING CHANGE** - download unsupported older release [here](https://github.com/ErikEJ/SqlCeToolbox/releases/tag/4.8.788)
 - Support for Microsoft.Data.SqlClient #980
 - Support for opening SQLite database with fts5 support #983
 - Simple .vsix based installer for SSMS 21
