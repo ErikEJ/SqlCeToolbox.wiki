@@ -8,7 +8,7 @@
 
 **New features**
 
-- Support for SSMS 21
+- Support for SSMS 22
 - Support for VS 2026 (broke in Insiders)
 
 # Release 4.9.35 (June 16, 2025)
