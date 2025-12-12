@@ -1,5 +1,7 @@
 # How do I get started using the Toolbox?
-Congratulations, you have now installed the extension. 
+
+If you have not installed the extension yet, use Visual Studio - Manage Extensions to install, or double click the downloaded .vsix file to install.
+
 To start using it in Visual Studio, launch the Toolbox from the button in Server Explorer, or from the Tools menu (View menu in SSMS):
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/toolbox4.png)
