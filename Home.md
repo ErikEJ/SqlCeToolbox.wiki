@@ -24,7 +24,7 @@ To use the "View Data as Report" feature, you need to install the [Microsoft Rep
 
 [Intro video](https://www.youtube.com/watch?v=sPOpaxd5-Pk)
 
-If you would like more information about using the Toolbox, you can download an overview e-book [Building Standalone Data-Driven Applications using SQL Server Compact 4.0](http://www.c-sharpcorner.com/ebooks/free/54/building-standalone-data-driven-applications-using-sql-serve.aspx). I also have a number of [feature blog posts](http://erikej.blogspot.dk/2010/07/content-overview.html) available.
+If you would like more information about using the Toolbox, you can download an overview e-book [Building Standalone Data-Driven Applications using SQL Server Compact 4.0](https://www.c-sharpcorner.com/blogs/free-book-building-standalone-datadriven-applications-using-sql-server-compact-40-is-available-now). I also have a number of [feature blog posts](http://erikej.blogspot.dk/2010/07/content-overview.html) available.
 
 I have two wiki posts on Entity Framework code generation with help from the Toolbox:
 - [EF6 workflow with SQLite DDEX provider](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider)
