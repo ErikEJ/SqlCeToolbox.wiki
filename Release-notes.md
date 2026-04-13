@@ -6,7 +6,10 @@
 
 # Release vNext
 
-* TBD
+* Bug fixes
+
+- SQL Compact connection dialog was broken
+- Do not constrain sqlite-net project types
 
 # Release 4.9.46 (October 10, 2025)
 
