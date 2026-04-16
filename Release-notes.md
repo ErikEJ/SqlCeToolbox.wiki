@@ -6,7 +6,7 @@
 
 # Release vNext
 
-* Bug fixes
+**Bug fixes**
 
 - SQL Compact connection dialog was broken
 - Do not constrain sqlite-net project types
