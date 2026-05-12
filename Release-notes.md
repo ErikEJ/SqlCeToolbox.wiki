@@ -10,6 +10,7 @@
 
 - SQL Compact connection dialog was broken
 - Do not constrain sqlite-net project types
+- Properly close connections used by Edit Data grid #1072
 
 # Release 4.9.46 (October 10, 2025)
 
