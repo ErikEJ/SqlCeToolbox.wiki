@@ -2,7 +2,7 @@
 
 [Visual Studio 2022 and later (daily build)](https://www.vsixgallery.com/extension/41521019-e4c7-480c-8ea8-fc4a2c6f50aa)  
 
-[SQL Server Management Studio 21.x (daily build)](https://www.vsixgallery.com/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760) - see readme for install instructions!
+[SQL Server Management Studio 22.x (daily build)](https://www.vsixgallery.com/extension/d6c77c32-fe4b-4f6d-ad5d-f7b755212760) - see readme for install instructions!
 
 # Release vNext
 
