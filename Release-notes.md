@@ -6,6 +6,10 @@
 
 # Release vNext
 
+* TBD
+
+# Release 4.9.65 (May 21, 2026)
+
 **Bug fixes**
 
 - SQL Compact connection dialog was broken
